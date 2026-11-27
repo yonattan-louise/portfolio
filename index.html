@@ -202,7 +202,7 @@
             }
             .facts {
                 display: grid;
-                grid-template-columns: 1fr 1fr 1.45fr;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: 35px;
                 margin-top: 48px;
                 padding-top: 28px;
@@ -467,9 +467,7 @@
                     <a href="#work">
                         Selected work
                     </a>
-                    <a href="projects.html">
-                        All projects
-                    </a>
+
                     <a href="#experience">
                         Experience
                     </a>
@@ -479,9 +477,7 @@
                     <a href="#contact">
                         Contact
                     </a>
-                    <a href="https://github.com/yonattan-louise">
-                        GitHub ↗
-                    </a>
+
                 </div>
             </nav>
         </header>
@@ -515,11 +511,17 @@
                                 </a>
                             </div>
                         </div>
-                        <!-- Replace this panel with an authorized profile photograph when available. -->
-                        <div class="portrait" id="portrait" style="padding: 24px; aspect-ratio: auto; text-align: left;">
-                            <span class="eyebrow">Professional focus</span>
-                            <strong style="font-size: 21px; color: #142b44; line-height: 1.4; margin-top: 12px;">From concept to implementation</strong>
-                            <p style="font-size: 15px; margin-top: 12px; margin-bottom: 0;">Product development, reliable engineering and practical AI.</p>
+                        <!-- Replace the placeholder with your profile photograph. -->
+                        <div class="portrait" id="portrait">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 100 100">
+                                <circle cx="50" cy="32" r="17">
+                                </circle>
+                                <path d="M18 90V78a32 32 0 0 1 64 0v12">
+                                </path>
+                            </svg>
+                            <span>
+                                Profile photo placeholder
+                            </span>
                         </div>
                     </div>
                     <!-- Experience and education highlights -->
@@ -538,14 +540,6 @@
                             </strong>
                             <span>
                                 Product ownership experience
-                            </span>
-                        </div>
-                        <div>
-                            <strong>
-                                Stanford Online
-                            </strong>
-                            <span>
-                                Artificial Intelligence Professional Certificate
                             </span>
                         </div>
                     </div>
@@ -849,11 +843,6 @@
                         </div>
                     </article>
                 </div>
-                <div class="all">
-                    <a class="btn" href="projects.html">
-                        View complete portfolio (15 projects) →
-                    </a>
-                </div>
             </section>
             <!-- Professional experience -->
             <section class="section-block section-tint" id="experience">
@@ -947,9 +936,7 @@
                         <a class="btn primary" href="mailto:yonattanlouise@hotmail.com">
                             Email me
                         </a>
-                        <a class="btn" href="https://github.com/yonattan-louise">
-                            GitHub ↗
-                        </a>
+
                     </div>
                 </div>
             </section>
