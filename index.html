@@ -6,19 +6,42 @@
         <title>
             Yonattan Louise | Product Leadership &amp; Software Engineering
         </title>
-        <meta name="description" content="Product leadership and software engineering portfolio of Yonattan Louise, combining technical product ownership, embedded systems, robotics, industrial automation and applied AI to turn ideas into high-quality solutions."/>
+        <meta name="description" content="Explore Yonattan Louise’s portfolio in product leadership, software engineering, robotics, embedded systems, and applied artificial intelligence."/>
         <meta name="author" content="Yonattan Louise"/>
         <link rel="canonical" href="https://yonattan-louise.github.io/portfolio/"/>
 
         <!-- Social sharing metadata -->
         <meta property="og:type" content="website"/>
         <meta property="og:title" content="Yonattan Louise | Product Leadership &amp; Software Engineering"/>
-        <meta property="og:description" content="Product leadership and software engineering portfolio of Yonattan Louise, combining technical product ownership, embedded systems, robotics, industrial automation and applied AI to turn ideas into high-quality solutions."/>
+        <meta property="og:description" content="Explore Yonattan Louise’s portfolio in product leadership, software engineering, robotics, embedded systems, and applied artificial intelligence."/>
         <meta property="og:url" content="https://yonattan-louise.github.io/portfolio/"/>
         <meta property="og:site_name" content="Yonattan Louise | Portfolio"/>
         <meta name="twitter:card" content="summary"/>
         <meta name="twitter:title" content="Yonattan Louise | Product Leadership &amp; Software Engineering"/>
-        <meta name="twitter:description" content="Product leadership and software engineering portfolio of Yonattan Louise, combining technical product ownership, embedded systems, robotics, industrial automation and applied AI to turn ideas into high-quality solutions."/>
+        <meta name="twitter:description" content="Explore Yonattan Louise’s portfolio in product leadership, software engineering, robotics, embedded systems, and applied artificial intelligence."/>
+        <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23185cbc'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='29' font-weight='bold' text-anchor='middle' fill='white'%3EYL%3C/text%3E%3C/svg%3E"/>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "ProfilePage",
+                "url": "https://yonattan-louise.github.io/portfolio/",
+                "mainEntity": {
+                    "@type": "Person",
+                    "name": "Yonattan Louise",
+                    "url": "https://yonattan-louise.github.io/portfolio/",
+                    "sameAs": [
+                        "https://github.com/yonattan-louise"
+                    ],
+                    "knowsAbout": [
+                        "Product leadership",
+                        "Software engineering",
+                        "Embedded systems",
+                        "Robotics",
+                        "Artificial intelligence"
+                    ]
+                }
+            }
+        </script>
         <style>
             * {
                 box-sizing: border-box;
@@ -195,7 +218,7 @@
                 color: #52677d;
             }
             .work {
-                padding: 75px 0;
+                padding: 60px 0;
             }
             .filters {
                 display: flex;
@@ -335,6 +358,96 @@
                     scroll-behavior: auto;
                 }
             }
+            /* Additional professional profile sections */
+            .section-block {
+                padding: 65px 0;
+                border-top: 1px solid #dce5ef;
+            }
+            .section-tint {
+                background: #f2f6fb;
+            }
+            .value-grid {
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 36px;
+                margin-top: 28px;
+            }
+            .value-grid article {
+                border-top: 3px solid #a6bfe0;
+                padding-top: 15px;
+            }
+            .value-grid h3 {
+                font-size: 20px;
+            }
+            .project-role {
+                color: #315b89;
+                font-weight: 650;
+                font-size: 14px;
+                margin-bottom: 14px;
+            }
+            .project details {
+                margin-top: 12px;
+                font-size: 15px;
+            }
+            .project summary {
+                cursor: pointer;
+                color: #1858bd;
+                font-weight: 650;
+            }
+            .project details p {
+                margin: 10px 0 0;
+            }
+            .journey {
+                max-width: 850px;
+                margin-top: 30px;
+            }
+            .journey article {
+                display: grid;
+                grid-template-columns: 150px 1fr;
+                gap: 25px;
+                border-bottom: 1px solid #dce5ef;
+                padding: 18px 0;
+            }
+            .journey h3, .credentials h3 {
+                font-size: 21px;
+                margin: 0 0 5px;
+            }
+            .journey time, .period {
+                color: #52677d;
+                font-size: 15px;
+            }
+            .journey p {
+                margin-bottom: 0;
+            }
+            .credentials {
+                display: grid;
+                grid-template-columns: 1.4fr 1fr;
+                gap: 40px;
+                margin-top: 28px;
+            }
+            .credentials ul {
+                color: #42576d;
+                padding-left: 22px;
+            }
+            .credentials article + article {
+                margin-top: 24px;
+            }
+            .project summary:focus-visible {
+                outline: 3px solid #2261e7;
+                outline-offset: 4px;
+            }
+            @media (max-width: 760px) {
+                .section-block {
+                    padding: 42px 0;
+                }
+                .value-grid, .credentials, .journey article {
+                    grid-template-columns: 1fr;
+                    gap: 12px;
+                }
+                .value-grid {
+                    gap: 22px;
+                }
+            }
         </style>
     </head>
     <body>
@@ -356,6 +469,12 @@
                     </a>
                     <a href="projects.html">
                         All projects
+                    </a>
+                    <a href="#experience">
+                        Experience
+                    </a>
+                    <a href="#education">
+                        Education
                     </a>
                     <a href="#contact">
                         Contact
@@ -382,30 +501,25 @@
                                 Bridging business vision and engineering execution.
                             </p>
                             <p class="lead">
-                                I combine deep technical expertise with product ownership and leadership skills to bridge the gap between business vision and engineering execution. My approach focuses on transforming complex ideas into high-quality solutions by balancing technical feasibility, cost, scope, delivery timelines, and business value.
+                                I combine hands-on engineering expertise with product leadership to turn ideas into high-quality products. I help teams make informed technical decisions, optimize resources, manage risks, and balance scope, cost, quality, and delivery timelines.
                             </p>
                             <p>
-                                With extensive experience in embedded systems, robotics, industrial automation, and new product development, complemented by advanced education in artificial intelligence, I bring both technical depth and a product-oriented mindset to solving real-world challenges.
+                                My experience spans embedded systems, robotics, industrial automation, and new product development. Complemented by advanced education in artificial intelligence, this background enables me to develop innovative solutions to real-world business and engineering challenges.
                             </p>
                             <div class="actions">
                                 <a class="btn primary" href="#work">
                                     View my work ↓
                                 </a>
-                                <a class="btn" href="https://github.com/yonattan-louise">
-                                    GitHub ↗
+                                <a class="btn" href="#contact">
+                                    Get in touch
                                 </a>
                             </div>
                         </div>
-                        <div class="portrait" id="portrait">
-                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 100 100">
-                                <circle cx="50" cy="32" r="17">
-                                </circle>
-                                <path d="M18 90V78a32 32 0 0 1 64 0v12">
-                                </path>
-                            </svg>
-                            <span>
-                                Profile photo placeholder
-                            </span>
+                        <!-- Replace this panel with an authorized profile photograph when available. -->
+                        <div class="portrait" id="portrait" style="padding: 24px; aspect-ratio: auto; text-align: left;">
+                            <span class="eyebrow">Professional focus</span>
+                            <strong style="font-size: 21px; color: #142b44; line-height: 1.4; margin-top: 12px;">From concept to implementation</strong>
+                            <p style="font-size: 15px; margin-top: 12px; margin-bottom: 0;">Product development, reliable engineering and practical AI.</p>
                         </div>
                     </div>
                     <!-- Experience and education highlights -->
@@ -431,9 +545,29 @@
                                 Stanford Online
                             </strong>
                             <span>
-                                Artificial Intelligence Professional Program
+                                Artificial Intelligence Professional Certificate
                             </span>
                         </div>
+                    </div>
+                </div>
+            </section>
+            <!-- How I create value -->
+            <section class="section-block" id="value">
+                <div class="wrap">
+                    <h2>How I create value</h2>
+                    <div class="value-grid">
+                        <article>
+                            <h3>Product strategy &amp; execution</h3>
+                            <p>Translate business needs into actionable roadmaps, prioritize valuable features and align multidisciplinary teams.</p>
+                        </article>
+                        <article>
+                            <h3>Engineering &amp; quality</h3>
+                            <p>Evaluate technical feasibility, design reliable solutions, manage complexity and promote early validation.</p>
+                        </article>
+                        <article>
+                            <h3>Innovation &amp; applied AI</h3>
+                            <p>Explore emerging technologies and translate AI capabilities into practical engineering and business applications.</p>
+                        </article>
                     </div>
                 </div>
             </section>
@@ -460,7 +594,7 @@
                     </button>
                 </div>
                 <div class="projects">
-                    <article class="project" data-category="leadership">
+                    <article id="scissor-lift" class="project" data-category="leadership">
                         <div class="visual">
                             <svg aria-hidden="true" fill="none" stroke="#416e9f" stroke-linejoin="round" stroke-width="2" viewBox="0 0 320 150">
                                 <path d="M105 112h110v14H105z M116 111l87-65 M204 111l-87-65 M116 46h88 M99 38h122v9H99z M99 38V18h122v20">
@@ -481,11 +615,12 @@
                             <h3>
                                 Rough Terrain Scissor Lift — NPD
                             </h3>
+                            <div class="project-role">Software Product Owner &amp; Technical Lead</div>
                             <p>
-                                Product ownership and cross-functional delivery of an industrial machine, emphasizing early integration and validation.
+                                Led feature-focused software delivery and aligned multidisciplinary teams to enable early machine operation.
                             </p>
                             <p class="impact">
-                                Enabled earlier system-level testing and reduced integration risk.
+                                Enabled earlier integrated testing and identification of design issues.
                             </p>
                             <div class="status">
                                 Professional · Published case study
@@ -495,7 +630,7 @@
                             </a>
                         </div>
                     </article>
-                    <article class="project" data-category="ai">
+                    <article id="voice-assistant" class="project" data-category="ai">
                         <div class="visual">
                             <svg aria-hidden="true" fill="none" stroke="#416e9f" stroke-linejoin="round" stroke-width="2" viewBox="0 0 320 150">
                                 <rect height="50" rx="5" width="65" x="25" y="50">
@@ -529,8 +664,9 @@
                             <h3>
                                 Intelligent Voice Assistant — RAG
                             </h3>
+                            <div class="project-role">Independent developer</div>
                             <p>
-                                A local-LLM assistant for technical manuals, with retrieval and conversational context. Voice interaction is part of the planned system.
+                                Developing a local-LLM assistant for technical manuals with retrieval and conversational context.
                             </p>
                             <p class="impact">
                                 Current proof of concept: document retrieval and local LLM responses.
@@ -538,12 +674,13 @@
                             <div class="status">
                                 Independent · In development
                             </div>
-                            <a class="project-link" href="projects.html#ai">
-                                View project directory →
-                            </a>
+                            <details>
+                                <summary>Project overview</summary>
+                                <p>The current prototype focuses on document ingestion, retrieval and local model responses. Speech recognition and text-to-speech are planned.</p>
+                            </details>
                         </div>
                     </article>
-                    <article class="project" data-category="embedded">
+                    <article id="differential-drive" class="project" data-category="embedded">
                         <div class="visual">
                             <svg aria-hidden="true" fill="none" stroke="#416e9f" stroke-linejoin="round" stroke-width="2" viewBox="0 0 320 150">
                                 <rect height="100" rx="15" width="94" x="113" y="30">
@@ -568,8 +705,9 @@
                             <h3>
                                 Differential Drive Control — Industrial AGV
                             </h3>
+                            <div class="project-role">Senior Control Engineer</div>
                             <p>
-                                Development and deployment of motion control for industrial automated guided vehicles.
+                                Designed and implemented differential-drive motion control for industrial AGVs.
                             </p>
                             <p class="impact">
                                 Supported customer integration and deployment in Canada.
@@ -577,12 +715,13 @@
                             <div class="status">
                                 Professional · Project summary
                             </div>
-                            <a class="project-link" href="projects.html#embedded">
-                                View project directory →
-                            </a>
+                            <details>
+                                <summary>Project overview</summary>
+                                <p>Owned the control feature from design through deployment and on-site troubleshooting.</p>
+                            </details>
                         </div>
                     </article>
-                    <article class="project" data-category="leadership">
+                    <article id="adas-tools" class="project" data-category="leadership">
                         <div class="visual">
                             <svg aria-hidden="true" fill="none" stroke="#416e9f" stroke-linejoin="round" stroke-width="2" viewBox="0 0 320 150">
                                 <rect height="85" rx="6" width="78" x="25" y="32">
@@ -605,21 +744,23 @@
                             <h3>
                                 ADAS Engineering Tools & Validation
                             </h3>
+                            <div class="project-role">Product Owner &amp; Software Developer</div>
                             <p>
-                                Product ownership and hands-on development of vehicle engineering tools and automated validation workflows.
+                                Co-led development of ADAS engineering tools and automated vehicle validation workflows.
                             </p>
                             <p class="impact">
-                                Led automation of more than 100 validation test cases.
+                                Led automation of HIL validation tests to improve repeatability.
                             </p>
                             <div class="status">
                                 Professional · Project summary
                             </div>
-                            <a class="project-link" href="projects.html#leadership">
-                                View project directory →
-                            </a>
+                            <details>
+                                <summary>Project overview</summary>
+                                <p>Work included multi-ECU configuration comparison, camera calibration and validation reporting.</p>
+                            </details>
                         </div>
                     </article>
-                    <article class="project" data-category="ai">
+                    <article id="fastslam" class="project" data-category="ai">
                         <div class="visual">
                             <svg aria-hidden="true" fill="none" stroke="#416e9f" stroke-linejoin="round" stroke-width="2" viewBox="0 0 320 150">
                                 <path d="M35 130Q75 128 92 92T157 75T235 36T288 22" stroke-dasharray="5 5">
@@ -656,18 +797,23 @@
                             <h3>
                                 FastSLAM — Robot Navigation
                             </h3>
+                            <div class="project-role">Senior Control Engineer</div>
                             <p>
-                                Contributions to probabilistic localization and mapping using particle and Kalman filtering.
+                                Contributed to FastSLAM components for robot localization and mapping.
+                            </p>
+                            <p class="impact">
+                                Applied particle and Kalman filtering to probabilistic state estimation.
                             </p>
                             <div class="status">
                                 Professional · Project summary
                             </div>
-                            <a class="project-link" href="projects.html#ai">
-                                View project directory →
-                            </a>
+                            <details>
+                                <summary>Project overview</summary>
+                                <p>Contributed to implementation and migration of FastSLAM components and mapping workflows.</p>
+                            </details>
                         </div>
                     </article>
-                    <article class="project" data-category="embedded">
+                    <article id="rtos-profiler" class="project" data-category="embedded">
                         <div class="visual">
                             <svg aria-hidden="true" fill="none" stroke="#416e9f" stroke-linejoin="round" stroke-width="2" viewBox="0 0 320 150">
                                 <path d="M30 32V135H300 M30 60H300M30 95H300" stroke="#b5c9dd">
@@ -684,20 +830,22 @@
                                 Embedded & Robotics
                             </div>
                             <h3>
-                                IoT / Zephyr RTOS Profiler
+                                Zephyr RTOS Profiler
                             </h3>
+                            <div class="project-role">RTOS Software Engineer</div>
                             <p>
-                                Kernel profiling and instrumentation for resource-constrained systems, including scheduling and interrupt events.
+                                Contributed kernel profiling and event instrumentation to the Zephyr open-source RTOS.
                             </p>
                             <p class="impact">
-                                Open-source kernel instrumentation and profiling experience.
+                                Supported observability of context switches, interrupts and low-power behavior.
                             </p>
                             <div class="status">
                                 Professional · Project summary
                             </div>
-                            <a class="project-link" href="projects.html#embedded">
-                                View project directory →
-                            </a>
+                            <details>
+                                <summary>Project overview</summary>
+                                <p>Additional work included QEMU enablement and embedded developer tooling.</p>
+                            </details>
                         </div>
                     </article>
                 </div>
@@ -707,6 +855,85 @@
                     </a>
                 </div>
             </section>
+            <!-- Professional experience -->
+            <section class="section-block section-tint" id="experience">
+                <div class="wrap">
+                    <h2>Professional journey</h2>
+                    <p>From industrial software engineering to robotics and technical product leadership.</p>
+                    <div class="journey">
+                        <article>
+                            <div class="period">2022–2026</div>
+                            <div>
+                                <h3>Genie / Terex</h3>
+                                <div class="project-role">Principal Embedded Engineer &amp; Software Product Owner</div>
+                                <p>New product development, embedded controls and cross-functional engineering leadership.</p>
+                            </div>
+                        </article>
+                        <article>
+                            <div class="period">2020–2022</div>
+                            <div>
+                                <h3>Bendix</h3>
+                                <div class="project-role">Product Owner &amp; Software Developer</div>
+                                <p>ADAS engineering tools and automated validation.</p>
+                            </div>
+                        </article>
+                        <article>
+                            <div class="period">2016–2020</div>
+                            <div>
+                                <h3>Dematic</h3>
+                                <div class="project-role">Senior Control Engineer</div>
+                                <p>Industrial robotics, AGVs, motion control and navigation.</p>
+                            </div>
+                        </article>
+                        <article>
+                            <div class="period">2014–2016</div>
+                            <div>
+                                <h3>Intel</h3>
+                                <div class="project-role">RTOS Software Engineer</div>
+                                <p>Zephyr RTOS, kernel profiling and embedded development.</p>
+                            </div>
+                        </article>
+                        <article>
+                            <div class="period">Earlier experience</div>
+                            <div>
+                                <h3>Industrial automation</h3>
+                                <div class="project-role">Software Engineering &amp; Technical Leadership</div>
+                                <p>Real-time industrial control, manufacturing systems and SCADA.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <!-- Education and credentials -->
+            <section class="section-block" id="education">
+                <div class="wrap">
+                    <h2>Education &amp; certifications</h2>
+                    <div class="credentials">
+                        <div>
+                            <article>
+                                <h3>Stanford Online</h3>
+                                <p>Artificial Intelligence Professional Certificate</p>
+                                <ul>
+                                    <li>Artificial Intelligence: Principles and Techniques</li>
+                                    <li>Deep Learning for Computer Vision</li>
+                                    <li>Deep Reinforcement Learning</li>
+                                </ul>
+                                <!-- Add personal credential verification links here. -->
+                            </article>
+                        </div>
+                        <div>
+                            <article>
+                                <h3>Scrum Inc.</h3>
+                                <p>Product Owner certification</p>
+                            </article>
+                            <article>
+                                <h3>Computer Science Engineering</h3>
+                                <p>Bachelor's degree — Universidad Nacional Experimental de Guayana</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
             <!-- Contact information -->
             <section class="contact" id="contact">
                 <div class="wrap">
@@ -714,7 +941,7 @@
                         Let's connect
                     </h2>
                     <p>
-                        Interested in technical product development, robotics, embedded engineering or applied AI?
+                        Open to opportunities in technical product leadership, software engineering, robotics and applied AI.
                     </p>
                     <div class="actions">
                         <a class="btn primary" href="mailto:yonattanlouise@hotmail.com">
@@ -727,6 +954,7 @@
                 </div>
             </section>
         </main>
+        <!-- Add verified LinkedIn and public résumé links to the contact section when available. -->
         <!-- Footer -->
         <footer class="wrap">
             © Yonattan Louise · Engineering portfolio
