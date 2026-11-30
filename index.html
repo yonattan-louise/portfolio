@@ -237,7 +237,8 @@
                 display: none;
             }
             .visual {
-                height: 185px;
+                height: auto;
+                aspect-ratio: 16 / 9;
                 background: #edf3fa;
                 position: relative;
                 display: grid;
@@ -248,6 +249,25 @@
                 width: 75%;
                 height: 145px;
             }
+            .visual.project-photo {
+                overflow: hidden;
+            }
+            .visual.project-photo img {
+                position: absolute;
+                inset: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center;
+                display: block;
+            }
+            .visual.project-photo span {
+                background: rgba(255, 255, 255, 0.9);
+                padding: 3px 8px;
+                border-radius: 4px;
+                color: #42576d;
+            }
+
             .visual span {
                 position: absolute;
                 bottom: 8px;
@@ -327,7 +347,8 @@
                     padding: 23px;
                 }
                 .visual {
-                    height: 165px;
+                    height: auto;
+                    aspect-ratio: 16 / 9;
                 }
             }
             @media(prefers-reduced-motion:reduce) {
@@ -498,7 +519,7 @@
                         </div>
                         <!-- Profile photograph -->
                         <div class="portrait" id="portrait">
-                            <img src="./images/profile_picture.jpeg" 
+                            <img src="./Foto%20cuadrada%20para%20perfil%20-%20fondo%20industria.jpeg" 
                                  alt="Professional profile photograph">
                         </div>
                     </div>
@@ -567,18 +588,11 @@
                 </div>
                 <div class="projects">
                     <article id="scissor-lift" class="project" data-category="leadership">
-                        <div class="visual">
-                            <svg aria-hidden="true" fill="none" stroke="#416e9f" stroke-linejoin="round" stroke-width="2" viewBox="0 0 320 150">
-                                <path d="M105 112h110v14H105z M116 111l87-65 M204 111l-87-65 M116 46h88 M99 38h122v9H99z M99 38V18h122v20">
-                                </path>
-                                <circle cx="122" cy="134" r="10">
-                                </circle>
-                                <circle cx="199" cy="134" r="10">
-                                </circle>
-                            </svg>
-                            <span>
-                                Concept illustration
-                            </span>
+                        <div class="visual project-photo">
+                            <img src="./images/RT_Scissor_Lift_NPD_Project.png"
+                                 alt="Rough terrain scissor lift with extended platform"
+                                 loading="lazy">
+                            <span>AI-generated concept illustration</span>
                         </div>
                         <div class="content">
                             <div class="category">
