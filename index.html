@@ -164,21 +164,18 @@
                 border: 1px solid #cedceb;
                 border-radius: 14px;
                 background: #e5edf6;
-                display: grid;
-                place-content: center;
-                text-align: center;
-                color: #607a96;
-                font-size: 13px;
+                position: relative;
                 overflow: hidden;
             }
-            .portrait svg {
-                width: 82px;
-                margin: 0 auto 12px;
-            }
+
             .portrait img {
+                position: absolute;
+                inset: 0;
                 width: 100%;
                 height: 100%;
                 object-fit: cover;
+                object-position: center;
+                display: block;
             }
             .actions {
                 display: flex;
@@ -316,7 +313,8 @@
                     gap: 25px;
                 }
                 .portrait {
-                    display: none;
+                    width: min(230px, 100%);
+                    justify-self: center;
                 }
 
                 .work {
@@ -402,28 +400,13 @@
             .project details p {
                 margin: 10px 0 0;
             }
-            .journey {
-                max-width: 850px;
-                margin-top: 30px;
-            }
-            .journey article {
-                display: grid;
-                grid-template-columns: 150px 1fr;
-                gap: 25px;
-                border-bottom: 1px solid #dce5ef;
-                padding: 18px 0;
-            }
-            .journey h3, .credentials h3 {
+
+
+            .credentials h3 {
                 font-size: 21px;
                 margin: 0 0 5px;
             }
-            .journey time, .period {
-                color: #52677d;
-                font-size: 15px;
-            }
-            .journey p {
-                margin-bottom: 0;
-            }
+
             .credentials {
                 display: grid;
                 grid-template-columns: 1.4fr 1fr;
@@ -445,7 +428,7 @@
                 .section-block {
                     padding: 42px 0;
                 }
-                .value-grid, .credentials, .journey article {
+                .value-grid, .credentials {
                     grid-template-columns: 1fr;
                     gap: 12px;
                 }
@@ -473,9 +456,6 @@
                         Selected work
                     </a>
 
-                    <a href="#experience">
-                        Experience
-                    </a>
                     <a href="#education">
                         Education
                     </a>
@@ -518,7 +498,7 @@
                         </div>
                         <!-- Profile photograph -->
                         <div class="portrait" id="portrait">
-                            <img src="https://github.com/yonattan-louise/portfolio/blob/fa0ad00da94b1dcadd140801386108cc902701aa/Foto%20cuadrada%20para%20perfil%20-%20fondo%20industria.jpeg" 
+                            <img src="./images/profile_picture.jpeg" 
                                  alt="Professional profile photograph">
                         </div>
                     </div>
@@ -840,55 +820,6 @@
                             </details>
                         </div>
                     </article>
-                </div>
-            </section>
-            <!-- Professional experience -->
-            <section class="section-block section-tint" id="experience">
-                <div class="wrap">
-                    <h2>Professional journey</h2>
-                    <p>From industrial software engineering to robotics and technical product leadership.</p>
-                    <div class="journey">
-                        <article>
-                            <div class="period">2022–2026</div>
-                            <div>
-                                <h3>Genie / Terex</h3>
-                                <div class="project-role">Principal Embedded Engineer &amp; Software Product Owner</div>
-                                <p>New product development, embedded controls and cross-functional engineering leadership.</p>
-                            </div>
-                        </article>
-                        <article>
-                            <div class="period">2020–2022</div>
-                            <div>
-                                <h3>Bendix</h3>
-                                <div class="project-role">Product Owner &amp; Software Developer</div>
-                                <p>ADAS engineering tools and automated validation.</p>
-                            </div>
-                        </article>
-                        <article>
-                            <div class="period">2016–2020</div>
-                            <div>
-                                <h3>Dematic</h3>
-                                <div class="project-role">Senior Control Engineer</div>
-                                <p>Industrial robotics, AGVs, motion control and navigation.</p>
-                            </div>
-                        </article>
-                        <article>
-                            <div class="period">2014–2016</div>
-                            <div>
-                                <h3>Intel</h3>
-                                <div class="project-role">RTOS Software Engineer</div>
-                                <p>Zephyr RTOS, kernel profiling and embedded development.</p>
-                            </div>
-                        </article>
-                        <article>
-                            <div class="period">Earlier experience</div>
-                            <div>
-                                <h3>Industrial automation</h3>
-                                <div class="project-role">Software Engineering &amp; Technical Leadership</div>
-                                <p>Real-time industrial control, manufacturing systems and SCADA.</p>
-                            </div>
-                        </article>
-                    </div>
                 </div>
             </section>
             <!-- Education and credentials -->
