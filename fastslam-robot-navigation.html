@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#f7f9fc">
+        <meta name="description" content="Contributed to FastSLAM components and mapping workflows, applying particle and Kalman filtering to probabilistic state estimation.">
+        <title>FastSLAM — Robot Navigation | Yonattan Louise</title>
+        <link rel="stylesheet" href="./case-study.css">
+    </head>
+    <body>
+        <header>
+            <nav class="topnav" aria-label="Main navigation">
+                <a class="brand" href="./index.html"><span class="mark">YL</span> YONATTAN LOUISE</a>
+                <div class="toplinks">
+                    <a href="#approach">Approach</a>
+                    <a href="#results">Results</a>
+                    <a class="back" href="./index.html#fastslam">← Back to portfolio</a>
+                </div>
+            </nav>
+        </header>
+        <section class="hero">
+            <div class="wrap">
+                <div class="hero-inner">
+                    <div>
+                        <div class="eyebrow"><span class="dot"></span> ROBOTICS / PROBABILISTIC ESTIMATION</div>
+                        <p style="font-weight: 700; margin: 16px 0 0;">FastSLAM — Robot Navigation</p>
+                        <h1>Supporting robot localization and mapping through <span>probabilistic estimation.</span></h1>
+                        <p>Contributed to FastSLAM components and mapping workflows, applying particle and Kalman filtering to probabilistic state estimation.</p>
+                        <div class="chips">
+                            <span class="chip">FastSLAM</span>
+                            <span class="chip">Particle Filtering</span>
+                            <span class="chip">Kalman Filtering</span>
+                            <span class="chip">Robotics</span>
+                        </div>
+                        <div class="actions">
+                            <a class="btn primary" href="#overview">Explore project ↓</a>
+                            <a class="btn secondary" href="#results">View outcomes ↗</a>
+                        </div>
+                    </div>
+                    <div class="terminal" aria-label="Project summary">
+                        <div class="term-head"><span class="term-title" style="margin-left: 0;">PROJECT AT A GLANCE</span></div>
+                        <div class="term-body" style="font-family: inherit; font-size: 14px; line-height: 1.6;">
+                            <div><strong>Role</strong><br>Senior Control Engineer</div>
+                            <hr>
+                            <div><strong>Focus</strong><br>Component implementation and migration</div>
+                            <hr>
+                            <div><strong>Outcome</strong><br><span class="ok">Contributed to robot localization and mapping functionality</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <strong>Localization</strong>
+                        <small>Probabilistic state estimation</small>
+                    </div>
+                    <div class="stat">
+                        <strong>Mapping</strong>
+                        <small>FastSLAM components</small>
+                    </div>
+                    <div class="stat">
+                        <strong>Engineering Contribution</strong>
+                        <small>Implementation and migration</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="wrap content">
+            <aside class="side" aria-label="Case study navigation">
+                <div class="side-label">ON THIS PAGE</div>
+                <nav class="toc">
+                    <a href="#overview">Project Context &amp; Objectives</a>
+                    <a href="#challenge">Engineering Challenges</a>
+                    <a href="#approach">Technical Approach</a>
+                    <a href="#development-flow">System Architecture &amp; Workflow</a>
+                    <a href="#ownership">Ownership &amp; Collaboration</a>
+                    <a href="#results">Results &amp; Technical Impact</a>
+                </nav>
+            </aside>
+            <main class="article">
+                <section id="overview">
+                    <h2>Project Context &amp; Objectives</h2>
+                    <p>Robot localization and mapping address the problem of estimating a robot’s position while representing its surroundings. My work involved FastSLAM components and mapping workflows.</p>
+                </section>
+                <section id="challenge">
+                    <h2>Engineering Challenges</h2>
+                    <p>Robot motion and observations contain uncertainty. Localization and mapping algorithms must represent that uncertainty while maintaining useful estimates of robot pose and environmental features.</p>
+                </section>
+                <section id="approach">
+                    <h2>Technical Approach</h2>
+                    <p>I contributed to implementation and migration of FastSLAM components, applying particle and Kalman filtering to probabilistic state estimation. The exact algorithm variant and implementation details are not specified in the available project summary.</p>
+                </section>
+                <section id="development-flow">
+                    <h2>System Architecture &amp; Workflow</h2>
+                    <p>This conceptual view explains the general FastSLAM principle: particles represent hypotheses about robot trajectory while conditional map estimates are updated using observations. It is not a claim about the specific proprietary implementation.</p>
+                    <div class="flow" aria-label="Conceptual workflow">
+                        <div class="flow-step"><b>1. Motion and observation inputs</b></div>
+                        <div class="flow-arrow" aria-hidden="true">↓</div>
+                        <div class="flow-step"><b>2. Particle-based trajectory hypotheses</b></div>
+                        <div class="flow-arrow" aria-hidden="true">↓</div>
+                        <div class="flow-step"><b>3. Conditional map estimation using filtering</b></div>
+                        <div class="flow-arrow" aria-hidden="true">↓</div>
+                        <div class="flow-step"><b>4. Localization and mapping estimates</b></div>
+                    </div>
+                </section>
+                <section id="ownership">
+                    <h2>Ownership &amp; Collaboration</h2>
+                    <p>My documented contribution focused on implementation and migration of algorithm components and mapping workflows. It demonstrates technical contribution and responsibility for component-level work; a formal team leadership role is not claimed.</p>
+                </section>
+                <section id="results">
+                    <h2>Results &amp; Technical Impact</h2>
+                    <p>The project demonstrates experience with probabilistic robotics algorithms and software implementation for localization and mapping. No benchmark or localization accuracy is claimed.</p>
+                </section>
+            </main>
+        </div>
+        <footer class="footer">
+            <div class="wrap foot-inner">
+                <span>© Yonattan Louise · Engineering portfolio</span>
+                <a href="./index.html#fastslam">Back to selected work</a>
+            </div>
+        </footer>
+        <script>
+            const links = [...document.querySelectorAll('.toc a')];
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver(entries => {
+                    for (const entry of entries) {
+                        if (entry.isIntersecting) {
+                            links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+                        }
+                    }
+                }, { rootMargin: '-16% 0px -69% 0px' });
+                document.querySelectorAll('main section[id]').forEach(section => observer.observe(section));
+            }
+        </script>
+    </body>
+</html>
