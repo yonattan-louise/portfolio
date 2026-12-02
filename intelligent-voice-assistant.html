@@ -1,129 +1,130 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="theme-color" content="#f7f9fc">
-        <meta name="description" content="Developing a technical-manual assistant using a local large language model, retrieval-augmented generation (RAG) and conversational context. The intended application is voice-guided industrial work.">
-        <title>Intelligent Voice Assistant — RAG | Yonattan Louise</title>
-        <link rel="stylesheet" href="./case-study.css">
-    </head>
-    <body>
-        <header>
-            <nav class="topnav" aria-label="Main navigation">
-                <a class="brand" href="./index.html"><span class="mark">YL</span> YONATTAN LOUISE</a>
-                <div class="toplinks">
-                    <a href="#approach">Approach</a>
-                    <a href="#results">Results</a>
-                    <a class="back" href="./index.html#voice-assistant">← Back to portfolio</a>
-                </div>
-            </nav>
-        </header>
-        <section class="hero">
-            <div class="wrap">
-                <div class="hero-inner">
-                    <div>
-                        <div class="eyebrow"><span class="dot"></span> APPLIED AI / INDEPENDENT PROJECT</div>
-                        <p style="font-weight: 700; margin: 16px 0 0;">Intelligent Voice Assistant — RAG</p>
-                        <h1>Making technical knowledge accessible through <span>local AI.</span></h1>
-                        <p>Developing a technical-manual assistant using a local large language model, retrieval-augmented generation (RAG) and conversational context. The intended application is voice-guided industrial work.</p>
-                        <div class="chips">
-                            <span class="chip">RAG</span>
-                            <span class="chip">Local LLM</span>
-                            <span class="chip">Document Retrieval</span>
-                            <span class="chip">Conversational Context</span>
-                        </div>
-                        <div class="actions">
-                            <a class="btn primary" href="#overview">Explore project ↓</a>
-                            <a class="btn secondary" href="#results">View outcomes ↗</a>
-                        </div>
-                    </div>
-                    <div class="terminal" aria-label="Project summary">
-                        <div class="term-head"><span class="term-title" style="margin-left: 0;">PROJECT AT A GLANCE</span></div>
-                        <div class="term-body" style="font-family: inherit; font-size: 14px; line-height: 1.6;">
-                            <div><strong>Role</strong><br>Independent Developer</div>
-                            <hr>
-                            <div><strong>Focus</strong><br>Incremental prototype and retrieval evaluation</div>
-                            <hr>
-                            <div><strong>Outcome</strong><br><span class="ok">Document retrieval and local LLM responses demonstrated in a proof of concept</span></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="stats">
-                    <div class="stat">
-                        <strong>Current Prototype</strong>
-                        <small>Document ingestion and retrieval</small>
-                    </div>
-                    <div class="stat">
-                        <strong>Local AI</strong>
-                        <small>Local model responses</small>
-                    </div>
-                    <div class="stat">
-                        <strong>Planned Capability</strong>
-                        <small>Speech input and output</small>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <div class="wrap content">
-            <aside class="side" aria-label="Case study navigation">
-                <div class="side-label">ON THIS PAGE</div>
-                <nav class="toc">
-                    <a href="#overview">Project Context &amp; Objectives</a>
-                    <a href="#challenge">Engineering Challenges</a>
-                    <a href="#approach">Technical Approach</a>
-                    <a href="#development-flow">System Architecture &amp; Workflow</a>
-                    <a href="#ownership">Ownership &amp; Collaboration</a>
-                    <a href="#results">Results &amp; Technical Impact</a>
-                </nav>
-            </aside>
-            <main class="article">
-                <section id="overview">
-                    <h2>Project Context &amp; Objectives</h2>
-                    <p>Industrial workers need access to technical procedures and troubleshooting information while performing tasks. The intended product is an assistant that makes manual content easier to access through natural-language interaction.</p>
-                    <figure class="project-figure">
-                        <img src="./images/Voice-Guided_Industrial_Maintenance.png" alt="Concept illustration for Intelligent Voice Assistant — RAG" loading="lazy">
-                        <figcaption>Concept illustration</figcaption>
-                    </figure>
-                </section>
-                <section id="challenge">
-                    <h2>Engineering Challenges</h2>
-                    <p>Technical manuals contain structured procedures and related sections. Retrieval must select relevant information and handle follow-up questions while local inference introduces resource and latency constraints.</p>
-                </section>
-                <section id="approach">
-                    <h2>Technical Approach</h2>
-                    <p>The proof of concept focuses on document ingestion, retrieval and local LLM responses. Conversational context is part of the design. Speech recognition and text-to-speech are planned, not presented as completed functionality.</p>
-                </section>
-                <section id="development-flow">
-                    <h2>System Architecture &amp; Workflow</h2>
-                    <p>The conceptual current workflow shows how document retrieval can supply context to the local model. Voice integration is a separate planned extension.</p>
-                    <div class="flow" aria-label="Conceptual workflow">
-                        <div class="flow-step"><b>1. Technical manuals and document ingestion</b></div>
-                        <div class="flow-arrow" aria-hidden="true">↓</div>
-                        <div class="flow-step"><b>2. Retrieve relevant content for the question</b></div>
-                        <div class="flow-arrow" aria-hidden="true">↓</div>
-                        <div class="flow-step"><b>3. Local LLM uses retrieved context</b></div>
-                        <div class="flow-arrow" aria-hidden="true">↓</div>
-                        <div class="flow-step"><b>4. Text response; voice interface planned</b></div>
-                    </div>
-                </section>
-                <section id="ownership">
-                    <h2>Ownership &amp; Collaboration</h2>
-                    <p>As an independent developer, I define the problem, scope the prototype and prioritize foundational capabilities before extending it to voice interaction. This demonstrates technical ownership and product-oriented experimentation, rather than team management.</p>
-                </section>
-                <section id="results">
-                    <h2>Results &amp; Technical Impact</h2>
-                    <p>The current proof of concept supports document retrieval and local LLM responses. The next steps are improving retrieval quality and integrating speech input and output. No field deployment or production accuracy is claimed.</p>
-                </section>
-            </main>
-        </div>
-        <footer class="footer">
-            <div class="wrap foot-inner">
-                <span>© Yonattan Louise · Engineering portfolio</span>
-                <a href="./index.html#voice-assistant">Back to selected work</a>
-            </div>
-        </footer>
-        <script>
+
+<html data-theme="dark" lang="en">
+<head><script src="./theme.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#0b111c" name="theme-color"/>
+<meta content="Developing a technical-manual assistant using a local large language model, retrieval-augmented generation (RAG) and conversational context. The intended application is voice-guided industrial work." name="description"/>
+<title>Intelligent Voice Assistant — RAG | Yonattan Louise</title>
+
+<link href="./theme.css" rel="stylesheet"/><link href="./case-study.css" rel="stylesheet"/></head>
+<body>
+<header>
+<nav aria-label="Main navigation" class="topnav">
+<a class="brand" href="./index.html"><span class="mark">YL</span> YONATTAN LOUISE</a>
+<div class="toplinks">
+<a href="#approach">Approach</a>
+<a href="#results">Results</a>
+<a class="back" href="./index.html#voice-assistant">← Back to portfolio</a>
+<button aria-label="Switch to light theme" aria-pressed="true" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" class="sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"></path></svg><svg aria-hidden="true" class="moon" viewbox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15Z"></path></svg><span class="theme-label">Light mode</span></button></div>
+</nav>
+</header>
+<section class="hero">
+<div class="wrap">
+<div class="hero-inner">
+<div>
+<div class="eyebrow"><span class="dot"></span> APPLIED AI / INDEPENDENT PROJECT</div>
+<p style="font-weight: 700; margin: 16px 0 0;">Intelligent Voice Assistant — RAG</p>
+<h1>Making technical knowledge accessible through <span>local AI.</span></h1>
+<p>Developing a technical-manual assistant using a local large language model, retrieval-augmented generation (RAG) and conversational context. The intended application is voice-guided industrial work.</p>
+<div class="chips">
+<span class="chip">RAG</span>
+<span class="chip">Local LLM</span>
+<span class="chip">Document Retrieval</span>
+<span class="chip">Conversational Context</span>
+</div>
+<div class="actions">
+<a class="btn primary" href="#overview">Explore project ↓</a>
+<a class="btn secondary" href="#results">View outcomes ↗</a>
+</div>
+</div>
+<div aria-label="Project summary" class="terminal">
+<div class="term-head"><span class="term-title" style="margin-left: 0;">PROJECT AT A GLANCE</span></div>
+<div class="term-body" style="font-family: inherit; font-size: 14px; line-height: 1.6;">
+<div><strong>Role</strong><br/>Independent Developer</div>
+<hr/>
+<div><strong>Focus</strong><br/>Incremental prototype and retrieval evaluation</div>
+<hr/>
+<div><strong>Outcome</strong><br/><span class="ok">Document retrieval and local LLM responses demonstrated in a proof of concept</span></div>
+</div>
+</div>
+</div>
+<div class="stats">
+<div class="stat">
+<strong>Current Prototype</strong>
+<small>Document ingestion and retrieval</small>
+</div>
+<div class="stat">
+<strong>Local AI</strong>
+<small>Local model responses</small>
+</div>
+<div class="stat">
+<strong>Planned Capability</strong>
+<small>Speech input and output</small>
+</div>
+</div>
+</div>
+</section>
+<div class="wrap content">
+<aside aria-label="Case study navigation" class="side">
+<div class="side-label">ON THIS PAGE</div>
+<nav class="toc">
+<a href="#overview">Project Context &amp; Objectives</a>
+<a href="#challenge">Engineering Challenges</a>
+<a href="#approach">Technical Approach</a>
+<a href="#development-flow">System Architecture &amp; Workflow</a>
+<a href="#ownership">Ownership &amp; Collaboration</a>
+<a href="#results">Results &amp; Technical Impact</a>
+</nav>
+</aside>
+<main class="article">
+<section id="overview">
+<h2>Project Context &amp; Objectives</h2>
+<p>Industrial workers need access to technical procedures and troubleshooting information while performing tasks. The intended product is an assistant that makes manual content easier to access through natural-language interaction.</p>
+<figure class="project-figure">
+<img alt="Concept illustration for Intelligent Voice Assistant — RAG" loading="lazy" src="./images/Voice-Guided_Industrial_Maintenance.png"/>
+<figcaption>Concept illustration</figcaption>
+</figure>
+</section>
+<section id="challenge">
+<h2>Engineering Challenges</h2>
+<p>Technical manuals contain structured procedures and related sections. Retrieval must select relevant information and handle follow-up questions while local inference introduces resource and latency constraints.</p>
+</section>
+<section id="approach">
+<h2>Technical Approach</h2>
+<p>The proof of concept focuses on document ingestion, retrieval and local LLM responses. Conversational context is part of the design. Speech recognition and text-to-speech are planned, not presented as completed functionality.</p>
+</section>
+<section id="development-flow">
+<h2>System Architecture &amp; Workflow</h2>
+<p>The conceptual current workflow shows how document retrieval can supply context to the local model. Voice integration is a separate planned extension.</p>
+<div aria-label="Conceptual workflow" class="flow">
+<div class="flow-step"><b>1. Technical manuals and document ingestion</b></div>
+<div aria-hidden="true" class="flow-arrow">↓</div>
+<div class="flow-step"><b>2. Retrieve relevant content for the question</b></div>
+<div aria-hidden="true" class="flow-arrow">↓</div>
+<div class="flow-step"><b>3. Local LLM uses retrieved context</b></div>
+<div aria-hidden="true" class="flow-arrow">↓</div>
+<div class="flow-step"><b>4. Text response; voice interface planned</b></div>
+</div>
+</section>
+<section id="ownership">
+<h2>Ownership &amp; Collaboration</h2>
+<p>As an independent developer, I define the problem, scope the prototype and prioritize foundational capabilities before extending it to voice interaction. This demonstrates technical ownership and product-oriented experimentation, rather than team management.</p>
+</section>
+<section id="results">
+<h2>Results &amp; Technical Impact</h2>
+<p>The current proof of concept supports document retrieval and local LLM responses. The next steps are improving retrieval quality and integrating speech input and output. No field deployment or production accuracy is claimed.</p>
+</section>
+</main>
+</div>
+<footer class="footer">
+<div class="wrap foot-inner">
+<span>© Yonattan Louise · Engineering portfolio</span>
+<a href="./index.html#voice-assistant">Back to selected work</a>
+</div>
+</footer>
+<script>
             const links = [...document.querySelectorAll('.toc a')];
             if ('IntersectionObserver' in window) {
                 const observer = new IntersectionObserver(entries => {
@@ -136,5 +137,5 @@
                 document.querySelectorAll('main section[id]').forEach(section => observer.observe(section));
             }
         </script>
-    </body>
+</body>
 </html>

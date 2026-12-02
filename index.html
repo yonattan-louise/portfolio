@@ -1,26 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8"/>
-        <meta content="width=device-width, initial-scale=1" name="viewport"/>
-        <title>
+
+<html data-theme="dark" lang="en">
+<head><script src="./theme.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
             Yonattan Louise | Product Leadership &amp; Software Engineering
         </title>
-        <meta name="description" content="Explore Yonattan Louise’s portfolio in product leadership, software engineering, robotics, embedded systems, and applied artificial intelligence."/>
-        <meta name="author" content="Yonattan Louise"/>
-        <link rel="canonical" href="https://yonattan-louise.github.io/portfolio/"/>
-
-        <!-- Social sharing metadata -->
-        <meta property="og:type" content="website"/>
-        <meta property="og:title" content="Yonattan Louise | Product Leadership &amp; Software Engineering"/>
-        <meta property="og:description" content="Explore Yonattan Louise’s portfolio in product leadership, software engineering, robotics, embedded systems, and applied artificial intelligence."/>
-        <meta property="og:url" content="https://yonattan-louise.github.io/portfolio/"/>
-        <meta property="og:site_name" content="Yonattan Louise | Portfolio"/>
-        <meta name="twitter:card" content="summary"/>
-        <meta name="twitter:title" content="Yonattan Louise | Product Leadership &amp; Software Engineering"/>
-        <meta name="twitter:description" content="Explore Yonattan Louise’s portfolio in product leadership, software engineering, robotics, embedded systems, and applied artificial intelligence."/>
-        <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23185cbc'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='29' font-weight='bold' text-anchor='middle' fill='white'%3EYL%3C/text%3E%3C/svg%3E"/>
-        <script type="application/ld+json">
+<meta content="Explore Yonattan Louise’s portfolio in product leadership, software engineering, robotics, embedded systems, and applied artificial intelligence." name="description"/>
+<meta content="Yonattan Louise" name="author"/>
+<link href="https://yonattan-louise.github.io/portfolio/" rel="canonical"/>
+<!-- Social sharing metadata -->
+<meta content="website" property="og:type"/>
+<meta content="Yonattan Louise | Product Leadership &amp; Software Engineering" property="og:title"/>
+<meta content="Explore Yonattan Louise’s portfolio in product leadership, software engineering, robotics, embedded systems, and applied artificial intelligence." property="og:description"/>
+<meta content="https://yonattan-louise.github.io/portfolio/" property="og:url"/>
+<meta content="Yonattan Louise | Portfolio" property="og:site_name"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Yonattan Louise | Product Leadership &amp; Software Engineering" name="twitter:title"/>
+<meta content="Explore Yonattan Louise’s portfolio in product leadership, software engineering, robotics, embedded systems, and applied artificial intelligence." name="twitter:description"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23185cbc'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='29' font-weight='bold' text-anchor='middle' fill='white'%3EYL%3C/text%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/>
+<script type="application/ld+json">
             {
                 "@context": "https://schema.org",
                 "@type": "ProfilePage",
@@ -42,786 +42,342 @@
                 }
             }
         </script>
-        <style>
-            * {
-                box-sizing: border-box;
-            }
-            html {
-                scroll-behavior: smooth;
-                scroll-padding-top: 90px;
-            }
-            body {
-                margin: 0;
-                color: #142b44;
-                background: #fff;
-                font: 17px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-            }
-            a {
-                color: #1858bd;
-                text-decoration: none;
-            }
-            a:hover {
-                text-decoration: underline;
-            }
-            a:focus-visible,button:focus-visible {
-                outline: 3px solid #2261e7;
-                outline-offset: 4px;
-            }
-            .wrap {
-                max-width: 1160px;
-                padding: 0 32px;
-                margin: auto;
-            }
-            header {
-                background: #fff;
-                border-bottom: 1px solid #dce5ef;
-            }
-            nav {
-                min-height: 76px;
-                display: flex;
-                align-items: center;
-                justify-content: space-between;
-                gap: 24px;
-                flex-wrap: wrap;
-            }
-            .brand {
-                font-weight: 750;
-                color: #142b44;
-                display: flex;
-                align-items: center;
-                gap: 12px;
-            }
-            .logo {
-                border: 1px solid #c8d9ef;
-                background: #edf4fe;
-                color: #1858bd;
-                padding: 4px 9px;
-                border-radius: 7px;
-                font-size: 15px;
-            }
-            .links {
-                display: flex;
-                gap: 24px;
-                flex-wrap: wrap;
-                font-size: 15px;
-            }
-            .links a {
-                color: #3b526b;
-            }
-            .hero {
-                background: #f2f6fb;
-                border-bottom: 1px solid #e0e8f1;
-                padding: 85px 0 55px;
-            }
-            .intro {
-                display: grid;
-                grid-template-columns: minmax(0,1fr) 230px;
-                gap: 65px;
-                align-items: center;
-            }
-            .eyebrow,.category {
-                font-size: 12px;
-                font-weight: 700;
-                letter-spacing: .09em;
-                text-transform: uppercase;
-                color: #1858bd;
-            }
-            h1 {
-                font-size: clamp(42px,6vw,70px);
-                letter-spacing: -.05em;
-                line-height: 1.08;
-                margin: 15px 0;
-            }
-            h2 {
-                font-size: clamp(29px,4vw,41px);
-                letter-spacing: -.035em;
-                line-height: 1.2;
-                margin: 0 0 14px;
-            }
-            h3 {
-                font-size: 23px;
-                line-height: 1.28;
-                letter-spacing: -.02em;
-                margin: 10px 0 12px;
-            }
-            .role {
-                font-size: clamp(20px,2.5vw,28px);
-                font-weight: 600;
-                color: #315b89;
-                line-height: 1.4;
-                margin: 0 0 24px;
-            }
-            p {
-                color: #42576d;
-                margin: 0 0 15px;
-            }
-            .lead {
-                font-size: 19px;
-                max-width: 720px;
-            }
-            .portrait {
-                aspect-ratio: 4/5;
-                border: 1px solid #cedceb;
-                border-radius: 14px;
-                background: #e5edf6;
-                position: relative;
-                overflow: hidden;
-            }
-
-            .portrait img {
-                position: absolute;
-                inset: 0;
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-                object-position: center;
-                display: block;
-            }
-            .actions {
-                display: flex;
-                gap: 12px;
-                flex-wrap: wrap;
-                margin-top: 27px;
-            }
-            .btn {
-                display: inline-block;
-                padding: 11px 20px;
-                border: 1px solid #c5d7ec;
-                border-radius: 7px;
-                background: white;
-                font-weight: 650;
-                font-size: 15px;
-            }
-            .primary {
-                background: #205bc8;
-                color: white;
-                border-color: #205bc8;
-            }
-            .work {
-                padding: 60px 0;
-            }
-            .filters {
-                display: flex;
-                flex-wrap: wrap;
-                gap: 10px;
-                margin: 28px 0 32px;
-            }
-            .filters button {
-                font: inherit;
-                font-size: 14px;
-                padding: 9px 15px;
-                border: 1px solid #d5e1ef;
-                border-radius: 6px;
-                background: #fff;
-                color: #39536e;
-                cursor: pointer;
-            }
-            .filters button[aria-pressed=true] {
-                background: #173c69;
-                color: white;
-                border-color: #173c69;
-            }
-            .projects {
-                display: grid;
-                grid-template-columns: repeat(2,minmax(0,1fr));
-                gap: 30px;
-            }
-            .project {
-                border: 1px solid #d8e3ee;
-                border-radius: 12px;
-                overflow: hidden;
-                display: flex;
-                flex-direction: column;
-            }
-            .project[hidden] {
-                display: none;
-            }
-            .visual {
-                flex: none;
-                width: 100%;
-                height: auto;
-                aspect-ratio: 16 / 9;
-                background: #edf3fa;
-                position: relative;
-                display: grid;
-                place-items: center;
-                border-bottom: 1px solid #d8e3ee;
-            }
-            .visual svg {
-                width: 75%;
-                height: 145px;
-            }
-            .visual.project-photo {
-                overflow: hidden;
-            }
-            .visual.project-photo img {
-                position: absolute;
-                inset: 0;
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-                object-position: center;
-                display: block;
-            }
-            .visual.project-photo span {
-                background: rgba(255, 255, 255, 0.9);
-                padding: 3px 8px;
-                border-radius: 4px;
-                color: #42576d;
-            }
-
-            .visual.project-photo.focus-right img {
-                object-position: 78% center;
-            }
-
-            .visual span {
-                position: absolute;
-                bottom: 8px;
-                right: 12px;
-                font-size: 10px;
-                color: #607a96;
-            }
-            .content {
-                padding: 25px 28px 28px;
-                display: flex;
-                flex-direction: column;
-                flex: 1;
-            }
-            .content p {
-                font-size: 16px;
-            }
-            .impact {
-                border-left: 3px solid #9abce8;
-                padding-left: 12px;
-                font-weight: 550;
-            }
-            .status {
-                color: #63788d;
-                font-size: 13px;
-                margin-top: auto;
-                padding-top: 10px;
-            }
-            .project-link {
-                font-weight: 650;
-                font-size: 15px;
-                margin-top: 12px;
-            }
-            .all {
-                text-align: center;
-                margin: 38px 0 0;
-            }
-            .contact {
-                background: #f2f6fb;
-                padding: 55px 0;
-                border-top: 1px solid #dce5ef;
-            }
-            footer {
-                padding: 25px 0;
-                color: #60748a;
-                font-size: 14px;
-            }
-            @media(max-width:760px) {
-                .wrap {
-                    padding: 0 22px;
-                }
-                nav {
-                    padding: 16px 0;
-                    gap: 12px;
-                }
-                .links {
-                    gap: 16px;
-                }
-                .hero {
-                    padding: 46px 0 35px;
-                }
-                .intro {
-                    grid-template-columns: 1fr;
-                    gap: 25px;
-                }
-                .portrait {
-                    width: min(230px, 100%);
-                    justify-self: center;
-                }
-
-                .work {
-                    padding: 45px 0;
-                }
-                .projects {
-                    grid-template-columns: 1fr;
-                }
-                .content {
-                    padding: 23px;
-                }
-                .visual {
-                    height: auto;
-                    aspect-ratio: 16 / 9;
-                }
-            }
-            @media(prefers-reduced-motion:reduce) {
-                html {
-                    scroll-behavior: auto;
-                }
-            }
-            /* Additional professional profile sections */
-            .section-block {
-                padding: 65px 0;
-                border-top: 1px solid #dce5ef;
-            }
-            .section-tint {
-                background: #f2f6fb;
-            }
-            .value-grid {
-                display: grid;
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-                gap: 36px;
-                margin-top: 28px;
-            }
-            .value-grid article {
-                display: flex;
-                flex-direction: column;
-                gap: 10px;
-                padding: 0 0 8px;
-            }
-            .value-grid h3 {
-                font-size: 22px;
-                margin: 0;
-            }
-            .value-grid p {
-                margin: 0 0 8px;
-                flex: 1;
-            }
-            .value-icon {
-                width: 36px;
-                height: 36px;
-                color: #205bc8;
-            }
-            .value-label {
-                color: #205bc8;
-                font-size: 12px;
-                font-weight: 650;
-                letter-spacing: .06em;
-                text-transform: uppercase;
-            }
-            .value-support {
-                border-top: 1px solid #d5e1ef;
-                padding-top: 12px;
-                color: #205bc8;
-                font-size: 15px;
-                font-weight: 650;
-            }
-            .project-role {
-                color: #315b89;
-                font-weight: 650;
-                font-size: 14px;
-                margin-bottom: 14px;
-            }
-            .project details {
-                margin-top: 12px;
-                font-size: 15px;
-            }
-            .project summary {
-                cursor: pointer;
-                color: #1858bd;
-                font-weight: 650;
-            }
-            .project details p {
-                margin: 10px 0 0;
-            }
-
-
-            .credentials h3 {
-                font-size: 21px;
-                margin: 0 0 5px;
-            }
-
-            .credentials {
-                display: grid;
-                grid-template-columns: 1.4fr 1fr;
-                gap: 40px;
-                margin-top: 28px;
-            }
-            .credentials ul {
-                color: #42576d;
-                padding-left: 22px;
-            }
-            .credentials article + article {
-                margin-top: 24px;
-            }
-            .project summary:focus-visible {
-                outline: 3px solid #2261e7;
-                outline-offset: 4px;
-            }
-            @media (max-width: 760px) {
-                .section-block {
-                    padding: 42px 0;
-                }
-                .value-grid, .credentials {
-                    grid-template-columns: 1fr;
-                    gap: 12px;
-                }
-                .value-grid {
-                    gap: 22px;
-                }
-            }
-        </style>
-    </head>
-    <body>
-        <!-- Main navigation -->
-        <header>
-            <nav aria-label="Main navigation" class="wrap">
-                <a class="brand" href="#about">
-                    <span class="logo">
+<link href="./theme.css" rel="stylesheet"/><link href="./index.css" rel="stylesheet"/><meta content="#0b111c" name="theme-color"/></head>
+<body>
+<!-- Main navigation -->
+<header>
+<nav aria-label="Main navigation" class="wrap">
+<a class="brand" href="#about">
+<span class="logo">
                         YL
                     </span>
                     Yonattan Louise
                 </a>
-                <div class="links">
-                    <a href="#about">
+<div class="links">
+<a href="#about">
                         About
                     </a>
-                    <a href="#work">
+<a href="#work">
                         Selected work
                     </a>
-
-                    <a href="#education">
+<a href="#education">
                         Education
                     </a>
-                    <a href="#contact">
+<a href="#contact">
                         Contact
                     </a>
-
-                </div>
-            </nav>
-        </header>
-        <main>
-            <!-- Professional introduction -->
-            <section class="hero" id="about">
-                <div class="wrap">
-                    <div class="intro">
-                        <div>
-                            <div class="eyebrow">
+<button aria-label="Switch to light theme" aria-pressed="true" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" class="sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"></path></svg><svg aria-hidden="true" class="moon" viewbox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15Z"></path></svg><span class="theme-label">Light mode</span></button></div>
+</nav>
+</header>
+<main>
+<!-- Professional introduction -->
+<section class="hero" id="about">
+<div class="wrap">
+<div class="intro">
+<div>
+<div class="eyebrow">
                                 Product Leadership &amp; Software Engineering
                             </div>
-                            <h1>
+<h1>
                                 Yonattan Louise
                             </h1>
-                            <p class="role">
+<p class="role">
                                 Bridging business vision and engineering execution.
                             </p>
-                            <p class="lead">
+<p class="lead">
                                 I combine hands-on engineering expertise with product leadership to turn ideas into high-quality products. I help teams make informed technical decisions, optimize resources, manage risks, and balance scope, cost, quality, and delivery timelines.
                             </p>
-                            <p>
+<p>
                                 My experience spans embedded systems, robotics, industrial automation, and new product development. Complemented by advanced education in artificial intelligence, this background enables me to develop innovative solutions to real-world business and engineering challenges.
                             </p>
-                            <div class="actions">
-                                <a class="btn primary" href="#work">
+<div class="actions">
+<a class="btn primary" href="#work">
                                     View my work ↓
                                 </a>
-                                <a class="btn" href="#contact">
+<a class="btn" href="#contact">
                                     Get in touch
                                 </a>
-                            </div>
-                        </div>
-                        <!-- Profile photograph -->
-                        <div class="portrait" id="portrait">
-                            <img src="./images/profile_picture.jpeg" 
-                                 alt="Professional profile photograph">
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- Unified core competencies and experience highlights -->
-            <section class="section-block section-tint" id="value">
-                <div class="wrap">
-                    <h2>How I create value</h2>
-                    <div class="value-grid">
-                        <article>
-                            <svg class="value-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="10"/>
-                                <circle cx="12" cy="12" r="6"/>
-                                <circle cx="12" cy="12" r="2"/>
-                            </svg>
-                            <div class="value-label">Strategy &amp; execution</div>
-                            <h3>Product Leadership</h3>
-                            <p>Turning business objectives into valuable products through effective leadership, prioritization and resource optimization.</p>
-                            <div class="value-support">6+ years of experience</div>
-                        </article>
-                        <article>
-                            <svg class="value-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                                <rect x="5" y="5" width="14" height="14" rx="2"/>
-                                <rect x="9" y="9" width="6" height="6"/>
-                                <path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/>
-                            </svg>
-                            <div class="value-label">Design &amp; implementation</div>
-                            <h3>Software Engineering</h3>
-                            <p>Designing and developing reliable, high-quality software for robotics, embedded systems and industrial applications.</p>
-                            <div class="value-support">20+ years of experience</div>
-                        </article>
-                        <article>
-                            <svg class="value-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M12 18V5a3 3 0 0 0-6-1 4 4 0 0 0-3 6 4 4 0 0 0 1 7 4 4 0 0 0 8 1Zm0-13a3 3 0 0 1 6-1 4 4 0 0 1 3 6 4 4 0 0 1-1 7 4 4 0 0 1-8 1M6 9h3m-3 5h3m6-5h3m-3 5h3"/>
-                            </svg>
-                            <div class="value-label">Intelligence &amp; innovation</div>
-                            <h3>Applied AI</h3>
-                            <p>Leveraging machine learning and intelligent algorithms to solve real-world business and engineering challenges.</p>
-                            <div class="value-support">AI &amp; Machine Learning Specialization</div>
-                        </article>
-                    </div>
-                </div>
-            </section>
-            <!-- Featured projects and category filters -->
-            <section class="work wrap" id="work">
-                <h2>
+</div>
+</div>
+<!-- Profile photograph -->
+<div class="portrait" id="portrait">
+<img alt="Professional profile photograph" src="./images/profile_picture.jpeg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Unified core competencies and experience highlights -->
+<section class="section-block section-tint" id="value">
+<div class="wrap">
+<h2>How I create value</h2>
+<div class="value-grid">
+<article>
+<svg aria-hidden="true" class="value-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="10"></circle>
+<circle cx="12" cy="12" r="6"></circle>
+<circle cx="12" cy="12" r="2"></circle>
+</svg>
+<div class="value-label">Strategy &amp; execution</div>
+<h3>Product Leadership</h3>
+<p>Turning business objectives into valuable products through effective leadership, prioritization and resource optimization.</p>
+<div class="value-support">6+ years of experience</div>
+</article>
+<article>
+<svg aria-hidden="true" class="value-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24">
+<rect height="14" rx="2" width="14" x="5" y="5"></rect>
+<rect height="6" width="6" x="9" y="9"></rect>
+<path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"></path>
+</svg>
+<div class="value-label">Design &amp; implementation</div>
+<h3>Software Engineering</h3>
+<p>Designing and developing reliable, high-quality software for robotics, embedded systems and industrial applications.</p>
+<div class="value-support">20+ years of experience</div>
+</article>
+<article>
+<svg aria-hidden="true" class="value-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24">
+<path d="M12 18V5a3 3 0 0 0-6-1 4 4 0 0 0-3 6 4 4 0 0 0 1 7 4 4 0 0 0 8 1Zm0-13a3 3 0 0 1 6-1 4 4 0 0 1 3 6 4 4 0 0 1-1 7 4 4 0 0 1-8 1M6 9h3m-3 5h3m6-5h3m-3 5h3"></path>
+</svg>
+<div class="value-label">Intelligence &amp; innovation</div>
+<h3>Applied AI</h3>
+<p>Leveraging machine learning and intelligent algorithms to solve real-world business and engineering challenges.</p>
+<div class="value-support">AI &amp; Machine Learning Specialization</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Featured projects and category filters -->
+<section class="work wrap" id="work">
+<h2>
                     Selected work
                 </h2>
-                <p>
+<p>
                     Explore the problems I have worked on, the products I have helped develop and the technologies I have implemented.
                 </p>
-                <div aria-label="Filter featured projects" class="filters">
-                    <button aria-pressed="true" data-filter="all" type="button">
+<div aria-label="Filter featured projects" class="filters">
+<button aria-pressed="true" data-filter="all" type="button">
                         All featured projects
                     </button>
-                    <button aria-pressed="false" data-filter="leadership" type="button">
+<button aria-pressed="false" data-filter="leadership" type="button">
                         Product Leadership
                     </button>
-                    <button aria-pressed="false" data-filter="ai" type="button">
-                        AI & ML
+<button aria-pressed="false" data-filter="ai" type="button">
+                        AI &amp; ML
                     </button>
-                    <button aria-pressed="false" data-filter="embedded" type="button">
-                        Embedded & Robotics
+<button aria-pressed="false" data-filter="embedded" type="button">
+                        Embedded &amp; Robotics
                     </button>
-                </div>
-                <div class="projects">
-                    <article id="scissor-lift" class="project" data-category="leadership">
-                        <div class="visual project-photo">
-                            <img src="./images/RT_Scissor_Lift_NPD_Project.png"
-                                 alt="Rough terrain scissor lift with extended platform"
-                                 loading="lazy">
-                            <span>Concept illustration</span>
-                        </div>
-                        <div class="content">
-                            <div class="category">
+</div>
+<div class="projects">
+<article class="project" data-category="leadership" id="scissor-lift">
+<div class="visual project-photo">
+<img alt="Rough terrain scissor lift with extended platform" loading="lazy" src="./images/RT_Scissor_Lift_NPD_Project.png"/>
+<span>Concept illustration</span>
+</div>
+<div class="content">
+<div class="category">
                                 Product Leadership
                             </div>
-                            <h3>
+<h3>
                                 Rough Terrain Scissor Lift — NPD
                             </h3>
-                            <div class="project-role">Software Product Owner &amp; Technical Lead</div>
-                            <p>
+<div class="project-role">Software Product Owner &amp; Technical Lead</div>
+<p>
                                 Led feature-focused software delivery and aligned multidisciplinary teams to enable early machine operation.
                             </p>
-                            <p class="impact">
+<p class="impact">
                                 Enabled earlier integrated testing and identification of design issues.
                             </p>
-                            <div class="status">
+<div class="status">
                                 Professional · Published case study
                             </div>
-                            <a class="project-link" href="./rough-terrain-scissor-lift.html">
+<a class="project-link" href="./rough-terrain-scissor-lift.html">
                                 View case study →
                             </a>
-                        </div>
-                    </article>
-                    <article id="voice-assistant" class="project" data-category="ai">
-                        <div class="visual project-photo">
-                            <img src="./images/Voice-Guided_Industrial_Maintenance.png"
-                                 alt="Intelligent Voice Assistance - RAG"
-                                 loading="lazy">
-                            <span>Concept illustration</span>
-                        </div>
-                        <div class="content">
-                            <div class="category">
-                                AI & Machine Learning
+</div>
+</article>
+<article class="project" data-category="ai" id="voice-assistant">
+<div class="visual project-photo">
+<img alt="Intelligent Voice Assistance - RAG" loading="lazy" src="./images/Voice-Guided_Industrial_Maintenance.png"/>
+<span>Concept illustration</span>
+</div>
+<div class="content">
+<div class="category">
+                                AI &amp; Machine Learning
                             </div>
-                            <h3>
+<h3>
                                 Intelligent Voice Assistant — RAG
                             </h3>
-                            <div class="project-role">Independent developer</div>
-                            <p>
+<div class="project-role">Independent developer</div>
+<p>
                                 Developing a local-LLM assistant for technical manuals with retrieval and conversational context.
                             </p>
-                            <p class="impact">
+<p class="impact">
                                 Current proof of concept: document retrieval and local LLM responses.
                             </p>
-                            <div class="status">
+<div class="status">
                                 Independent · In development
                             </div>
-                            <a class="project-link" href="./intelligent-voice-assistant.html">
+<a class="project-link" href="./intelligent-voice-assistant.html">
                                 View technical showcase →
                             </a>
-                        </div>
-                    </article>
-                    <article id="differential-drive" class="project" data-category="embedded">
-                        <div class="visual project-photo">
-                            <img src="./images/Windshield-Loaded_AGV_in_Factory_Aisle.png"
-                                 alt="Differential Drive AGV"
-                                 loading="lazy">
-                            <span>Concept illustration</span>
-                        </div>
-                        <div class="content">
-                            <div class="category">
-                                Embedded & Robotics
+</div>
+</article>
+<article class="project" data-category="embedded" id="differential-drive">
+<div class="visual project-photo">
+<img alt="Differential Drive AGV" loading="lazy" src="./images/Windshield-Loaded_AGV_in_Factory_Aisle.png"/>
+<span>Concept illustration</span>
+</div>
+<div class="content">
+<div class="category">
+                                Embedded &amp; Robotics
                             </div>
-                            <h3>
-                                Differential Drive Control — Industrial AGV
-                            </h3>
-                            <div class="project-role">Senior Control Engineer</div>
-                            <p>
-                                Designed and implemented differential-drive motion control for industrial AGVs.
-                            </p>
-                            <p class="impact">
-                                Supported customer integration and deployment in Canada.
-                            </p>
-                            <div class="status">
+<h3>Differential Drive AGV — Kinematic Adaptation</h3>
+<div class="project-role">Senior Control Engineer</div>
+<p>Designed a bidirectional kinematic interface to reuse mature tricycle-based motion control software on a differential-drive AGV.</p>
+<p class="impact">Enabled precise autonomous material transportation and supported customer integration and deployment in Canada.</p>
+<div class="status">
                                 Professional · Case study
                             </div>
-                            <a class="project-link" href="./differential-drive-agv.html">
+<a class="project-link" href="./differential-drive-agv.html">
                                 View technical showcase →
                             </a>
-                        </div>
-                    </article>
-                    <article id="adas-tools" class="project" data-category="leadership">
-                        <div class="visual project-photo focus-right">
-                            <img src="./images/clean-truck-validation-lab.png"
-                                 alt="ADAS Engineering Tools Validation"
-                                 loading="lazy">
-                            <span>Concept illustration</span>
-                        </div>
-                        <div class="content">
-                            <div class="category">
+</div>
+</article>
+<article class="project" data-category="leadership" id="adas-tools">
+<div class="visual project-photo focus-right">
+<img alt="ADAS Engineering Tools Validation" loading="lazy" src="./images/clean-truck-validation-lab.png"/>
+<span>Concept illustration</span>
+</div>
+<div class="content">
+<div class="category">
                                 Product Leadership
                             </div>
-                            <h3>
-                                ADAS Engineering Tools & Validation
+<h3>
+                                ADAS Engineering Tools &amp; Validation
                             </h3>
-                            <div class="project-role">Product Owner &amp; Software Developer</div>
-                            <p>
+<div class="project-role">Product Owner &amp; Software Developer</div>
+<p>
                                 Co-led development of ADAS engineering tools and automated vehicle validation workflows.
                             </p>
-                            <p class="impact">
+<p class="impact">
                                 Led automation of HIL validation tests to improve repeatability.
                             </p>
-                            <div class="status">
+<div class="status">
                                 Professional · Case study
                             </div>
-                            <a class="project-link" href="./adas-engineering-tools.html">
+<a class="project-link" href="./adas-engineering-tools.html">
                                 View case study →
                             </a>
-                        </div>
-                    </article>
-                    <article id="fastslam" class="project" data-category="ai">
-						<div class="visual project-photo">
-							<img src="./images/SLAM_Trajectories_and_Landmarks.png"
-								 alt="FastSLAM robot trajectories and landmark estimation"
-								 loading="lazy">
-							<span>Concept illustration</span>
-						</div>
-                        <div class="content">
-                            <div class="category">
-                                AI & Machine Learning
+</div>
+</article>
+<article class="project" data-category="ai" id="fastslam">
+<div class="visual project-photo">
+<img alt="FastSLAM robot trajectories and landmark estimation" loading="lazy" src="./images/SLAM_Trajectories_and_Landmarks.png"/>
+<span>Concept illustration</span>
+</div>
+<div class="content">
+<div class="category">
+                                AI &amp; Machine Learning
                             </div>
-                            <h3>
+<h3>
                                 FastSLAM — Robot Navigation
                             </h3>
-                            <div class="project-role">Senior Control Engineer</div>
-                            <p>
+<div class="project-role">Senior Control Engineer</div>
+<p>
                                 Contributed to FastSLAM components for robot localization and mapping.
                             </p>
-                            <p class="impact">
+<p class="impact">
                                 Applied particle and Kalman filtering to probabilistic state estimation.
                             </p>
-                            <div class="status">
+<div class="status">
                                 Professional · Case study
                             </div>
-                            <a class="project-link" href="./fastslam-robot-navigation.html">
+<a class="project-link" href="./fastslam-robot-navigation.html">
                                 View technical showcase →
                             </a>
-                        </div>
-                    </article>
-                    <article id="rtos-profiler" class="project" data-category="embedded">
-						<div class="visual project-photo">
-							<img src="./images/Zephyr_RTOS_Kernel_Timeline.png"
-								 alt="Zephyr RTOS kernel profiling and event timeline"
-								 loading="lazy">
-							<span>Concept illustration</span>
-						</div>
-                        <div class="content">
-                            <div class="category">
-                                Embedded & Robotics
+</div>
+</article>
+<article class="project" data-category="embedded" id="rtos-profiler">
+<div class="visual project-photo">
+<img alt="Zephyr RTOS kernel profiling and event timeline" loading="lazy" src="./images/Zephyr_RTOS_Kernel_Timeline.png"/>
+<span>Concept illustration</span>
+</div>
+<div class="content">
+<div class="category">
+                                Embedded &amp; Robotics
                             </div>
-                            <h3>
+<h3>
                                 Zephyr RTOS Profiler
                             </h3>
-                            <div class="project-role">RTOS Software Engineer</div>
-                            <p>
+<div class="project-role">RTOS Software Engineer</div>
+<p>
                                 Contributed kernel profiling and event instrumentation to the Zephyr open-source RTOS.
                             </p>
-                            <p class="impact">
+<p class="impact">
                                 Supported observability of context switches, interrupts and low-power behavior.
                             </p>
-                            <div class="status">
+<div class="status">
                                 Professional · Case study
                             </div>
-                            <a class="project-link" href="./zephyr-rtos-profiler.html">
+<a class="project-link" href="./zephyr-rtos-profiler.html">
                                 View technical showcase →
                             </a>
-                        </div>
-                    </article>
-                </div>
-            </section>
-            <!-- Education and credentials -->
-            <section class="section-block" id="education">
-                <div class="wrap">
-                    <h2>Education &amp; certifications</h2>
-                    <div class="credentials">
-                        <div>
-                            <article>
-                                <h3>Stanford Online</h3>
-                                <p><a href="https://digitalcredential.stanford.edu/check/D96B4725A120C5C5654F61046863B0461CBD954B2CCBD8AFB404A22C19FF0827N1F4V1RGdnVtTVBDUmRVeHdSNVMwUFRuN3VBVGlkV2F3cTJkSlNYbFVWU3pNMUN3" target="_blank" rel="noopener noreferrer">Artificial Intelligence Professional Certificate ↗</a></p>
-                                <ul>
-                                    <li><a href="https://digitalcredential.stanford.edu/check/332B603474880718AB0556B602260C4523E83672D8DA322D36D01E7A7F341705MkxGSlErQ0ViRW1sZTFvUE5TMWF5K0h0eURacXRaRTdENGRHQjJvek1NUnlHTm84" target="_blank" rel="noopener noreferrer">XCS221 — Artificial Intelligence: Principles and Techniques ↗</a></li>
-                                    <li><a href="https://digitalcredential.stanford.edu/check/075A7D348777E0AD9B66BB417A9860F11D1AB0034D98F7C0C51F4B870F703E88QjZNLy9ZbGVJcUpqNXA5SGd1MlhYRU9ZWDVLclRwb254a0J0WC96RDJER0FNU0xr" target="_blank" rel="noopener noreferrer">XCS231N — Deep Learning for Computer Vision ↗</a></li>
-                                    <li><a href="https://digitalcredential.stanford.edu/check/318819A24C989EEFB4C05EFEE3407EECFD2239E3CA54C0207B3F74B6C3B2A4B5ejMwa25kUUdZUVI1M0pnUXJ2WlVvV09Pc0RqS1BJcFA1SGc0TWdLS2JQN1lvQk5i" target="_blank" rel="noopener noreferrer">XCS224R — Deep Reinforcement Learning ↗</a></li>
-                                </ul>
-                            </article>
-                        </div>
-                        <div>
-                            <article>
-                                <h3>Scrum Inc.</h3>
-                                <p><a href="documents/RPO-0975009.pdf" target="_blank" rel="noopener noreferrer">Product Owner certification ↗</a></p>
-                            </article>
-                            <article>
-                                <h3>Computer Science Engineering</h3>
-                                <p>Bachelor's degree — Universidad Nacional Experimental de Guayana</p>
-                            </article>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- Contact information -->
-            <section class="contact" id="contact">
-                <div class="wrap">
-                    <h2>
+</div>
+</article>
+</div>
+</section>
+<!-- Education and credentials -->
+<section class="section-block" id="education">
+<div class="wrap">
+<h2>Education &amp; certifications</h2>
+<div class="credentials">
+<div>
+<article>
+<h3>Stanford Online</h3>
+<p><a href="https://digitalcredential.stanford.edu/check/D96B4725A120C5C5654F61046863B0461CBD954B2CCBD8AFB404A22C19FF0827N1F4V1RGdnVtTVBDUmRVeHdSNVMwUFRuN3VBVGlkV2F3cTJkSlNYbFVWU3pNMUN3" rel="noopener noreferrer" target="_blank">Artificial Intelligence Professional Certificate ↗</a></p>
+<ul>
+<li><a href="https://digitalcredential.stanford.edu/check/332B603474880718AB0556B602260C4523E83672D8DA322D36D01E7A7F341705MkxGSlErQ0ViRW1sZTFvUE5TMWF5K0h0eURacXRaRTdENGRHQjJvek1NUnlHTm84" rel="noopener noreferrer" target="_blank">XCS221 — Artificial Intelligence: Principles and Techniques ↗</a></li>
+<li><a href="https://digitalcredential.stanford.edu/check/075A7D348777E0AD9B66BB417A9860F11D1AB0034D98F7C0C51F4B870F703E88QjZNLy9ZbGVJcUpqNXA5SGd1MlhYRU9ZWDVLclRwb254a0J0WC96RDJER0FNU0xr" rel="noopener noreferrer" target="_blank">XCS231N — Deep Learning for Computer Vision ↗</a></li>
+<li><a href="https://digitalcredential.stanford.edu/check/318819A24C989EEFB4C05EFEE3407EECFD2239E3CA54C0207B3F74B6C3B2A4B5ejMwa25kUUdZUVI1M0pnUXJ2WlVvV09Pc0RqS1BJcFA1SGc0TWdLS2JQN1lvQk5i" rel="noopener noreferrer" target="_blank">XCS224R — Deep Reinforcement Learning ↗</a></li>
+</ul>
+</article>
+</div>
+<div>
+<article>
+<h3>Scrum Inc.</h3>
+<p><a href="documents/RPO-0975009.pdf" rel="noopener noreferrer" target="_blank">Product Owner certification ↗</a></p>
+</article>
+<article>
+<h3>Computer Science Engineering</h3>
+<p>Bachelor's degree — Universidad Nacional Experimental de Guayana</p>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact information -->
+<section class="contact" id="contact">
+<div class="wrap">
+<h2>
                         Let's connect
                     </h2>
-                    <p>
+<p>
                         Open to opportunities in technical product leadership, software engineering, robotics and applied AI.
                     </p>
-                    <div class="actions">
-                        <a class="btn primary" href="mailto:yonattanlouise@hotmail.com">
+<div class="actions">
+<a class="btn primary" href="mailto:yonattanlouise@hotmail.com">
                             Email me
                         </a>
-
-                    </div>
-                </div>
-            </section>
-        </main>
-        <!-- Add verified LinkedIn and public résumé links to the contact section when available. -->
-        <!-- Footer -->
-        <footer class="wrap">
+</div>
+</div>
+</section>
+</main>
+<!-- Add verified LinkedIn and public résumé links to the contact section when available. -->
+<!-- Footer -->
+<footer class="wrap">
             © Yonattan Louise · Engineering portfolio
         </footer>
-        <script>
+<script>
             // Filter featured projects by category.
             document.querySelectorAll('[data-filter]').forEach(button => {
                 button.addEventListener('click', () => {
@@ -837,5 +393,5 @@
                 });
             });
         </script>
-    </body>
+</body>
 </html>
