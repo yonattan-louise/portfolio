@@ -1,0 +1,157 @@
+/* Shared case study sidebar, scoped to the technical showcases. */
+
+.study-layout {
+    display: grid;
+    grid-template-columns: 225px minmax(0,1fr);
+    gap: 32px;
+    align-items: start;
+    margin-top: 32px;
+}
+
+.study-body {
+    min-width: 0;
+}
+
+.study-side {
+    position: sticky;
+    top: 24px;
+    align-self: start;
+    max-height: calc(100vh - 48px);
+    overflow: auto;
+    scrollbar-width: thin;
+}
+
+.study-side .side-label {
+    padding: 0 12px 12px;
+    color: var(--theme-muted);
+    font: 700 11px ui-monospace,monospace;
+    letter-spacing: .12em;
+}
+
+.study-side .toc {
+    display: grid;
+    gap: 3px;
+    border-left: 1px solid var(--theme-line);
+    padding: 0 0 0 10px;
+    margin: 0;
+    max-width: none;
+}
+
+.study-side .toc a {
+    display: block;
+    padding: 9px 12px;
+    border-radius: 7px;
+    color: var(--theme-muted);
+    font: 400 13px/1.65 system-ui,sans-serif;
+    text-decoration: none;
+}
+
+html[data-theme=light] .study-side .toc a:hover {
+    background: #dce7f4;
+    color: #174da6;
+}
+
+html[data-theme=light] .study-side .toc a.active {
+    background: #d2e3fa;
+    color: #174da6;
+    font-weight: 650;
+    box-shadow: inset 3px 0 #2563eb;
+}
+
+html[data-theme=dark] .study-side .toc a:hover {
+    background: #1a2940;
+    color: #93c5fd;
+}
+
+html[data-theme=dark] .study-side .toc a.active {
+    background: #203653;
+    color: #93c5fd;
+    font-weight: 650;
+    box-shadow: inset 3px 0 #60a5fa;
+}
+
+.study-side .toc a:focus-visible {
+    outline: 2px solid var(--theme-accent);
+    outline-offset: 2px;
+}
+
+.study-side .sidebar-note {
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px solid var(--theme-line);
+    border-radius: 11px;
+    background: var(--theme-raised);
+    color: var(--theme-muted);
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.study-side .sidebar-note b {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--theme-text);
+    font-weight: 700;
+}
+
+.study-body > section[id] {
+    scroll-margin-top: 24px;
+}
+
+.study-body > section:first-child {
+    margin-top: 0;
+}
+
+.study-layout .grid {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+}
+
+.study-layout .grid > * {
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+@media(max-width:950px) {
+    .study-layout {
+        grid-template-columns: minmax(0,1fr);
+        gap: 24px;
+    }
+    .study-side {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+    .study-side .toc {
+        display: flex;
+        overflow-x: auto;
+        white-space: nowrap;
+        border-left: 0;
+        padding: 0 0 8px;
+    }
+    .study-side .toc a {
+        flex: none;
+    }
+    .study-side .sidebar-note {
+        margin-top: 12px;
+    }
+    .study-side .side-label {
+        padding-left: 0;
+    }
+}
+
+@media(max-width:700px) {
+    .study-layout .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(prefers-reduced-motion:no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+@media(min-width:701px) {
+    .study-body .grid:has(> .tile) {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+}

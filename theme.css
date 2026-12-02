@@ -1,15 +1,147 @@
-html{color-scheme:dark;--theme-bg:#0b111c;--theme-panel:#121c2c;--theme-raised:#1a2940;--theme-line:#33465e;--theme-text:#f1f5f9;--theme-muted:#c5d1e0;--theme-accent:#70b5ff;--theme-green:#62d7b3;--theme-amber:#f5bd69;--theme-button:#205bc8;--theme-button-text:#fff;--theme-grid:#33465e;--theme-vehicle:#263b53;--theme-wheel:#a9b8cc;--theme-outline:#8297b0}
-html[data-theme=light]{color-scheme:light;--theme-bg:#e6edf5;--theme-panel:#fff;--theme-raised:#edf3fa;--theme-line:#bccbdb;--theme-text:#16243b;--theme-muted:#334155;--theme-accent:#1858bd;--theme-green:#087c62;--theme-amber:#94600c;--theme-button:#205bc8;--theme-button-text:#fff;--theme-grid:#c2cedd;--theme-vehicle:#d9e5f3;--theme-wheel:#52647a;--theme-outline:#71869e;--theme-shadow:0 4px 16px rgba(22,36,59,.07)}
-.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;font:600 13px/1.4 system-ui,sans-serif;color:var(--theme-text);background:var(--theme-panel);border:1px solid var(--theme-line);border-radius:8px;padding:8px 12px;cursor:pointer;min-height:38px}.theme-toggle:hover{border-color:var(--theme-accent)}.theme-toggle:focus-visible{outline:3px solid var(--theme-accent);outline-offset:3px}.theme-toggle svg{width:17px;height:17px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7}.theme-toggle[hidden]{display:none}.theme-toggle .moon{display:none}html[data-theme=light] .theme-toggle .sun{display:none}html[data-theme=light] .theme-toggle .moon{display:block}html{background:var(--theme-bg)}body{background:var(--theme-bg)}
+html {
+    color-scheme: dark;
+    --theme-bg: #0b111c;
+    --theme-panel: #121c2c;
+    --theme-raised: #1a2940;
+    --theme-line: #33465e;
+    --theme-text: #f1f5f9;
+    --theme-muted: #c5d1e0;
+    --theme-accent: #70b5ff;
+    --theme-green: #62d7b3;
+    --theme-amber: #f5bd69;
+    --theme-button: #205bc8;
+    --theme-button-text: #fff;
+    --theme-grid: #33465e;
+    --theme-vehicle: #263b53;
+    --theme-wheel: #a9b8cc;
+    --theme-outline: #8297b0;
+}
+
+html[data-theme=light] {
+    color-scheme: light;
+    --theme-bg: #e6edf5;
+    --theme-panel: #fff;
+    --theme-raised: #edf3fa;
+    --theme-line: #bccbdb;
+    --theme-text: #16243b;
+    --theme-muted: #334155;
+    --theme-accent: #1858bd;
+    --theme-green: #087c62;
+    --theme-amber: #94600c;
+    --theme-button: #205bc8;
+    --theme-button-text: #fff;
+    --theme-grid: #c2cedd;
+    --theme-vehicle: #d9e5f3;
+    --theme-wheel: #52647a;
+    --theme-outline: #71869e;
+    --theme-shadow: 0 4px 16px rgba(22,36,59,.07);
+}
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    white-space: nowrap;
+    font: 600 13px/1.4 system-ui,sans-serif;
+    color: var(--theme-text);
+    background: var(--theme-panel);
+    border: 1px solid var(--theme-line);
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+    min-height: 38px;
+}
+
+.theme-toggle:hover {
+    border-color: var(--theme-accent);
+}
+
+.theme-toggle:focus-visible {
+    outline: 3px solid var(--theme-accent);
+    outline-offset: 3px;
+}
+
+.theme-toggle svg {
+    width: 17px;
+    height: 17px;
+    flex: none;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.7;
+}
+
+.theme-toggle[hidden] {
+    display: none;
+}
+
+.theme-toggle .moon {
+    display: none;
+}
+
+html[data-theme=light] .theme-toggle .sun {
+    display: none;
+}
+
+html[data-theme=light] .theme-toggle .moon {
+    display: block;
+}
+
+html {
+    background: var(--theme-bg);
+}
+
+body {
+    background: var(--theme-bg);
+}
 
 /* Enhanced light mode — shared across landing and project pages. */
-html[data-theme=light] body {background:var(--theme-bg);color:var(--theme-text)}
-html[data-theme=light] :is(header,.project,.terminal,.stat,.article section,.metric,.diagram,.panel,details) {background:var(--theme-panel);border-color:var(--theme-line);box-shadow:var(--theme-shadow)}
-html[data-theme=light] :is(.hero,.contact,.section-tint) {background:var(--theme-raised);border-color:var(--theme-line)}
-html[data-theme=light] :is(.visual,.term-head,.sidebar-note,.flow-step,.article .panel,.outcome,.node,.plot,.readouts div) {background:var(--theme-raised);border-color:var(--theme-line)}
-html[data-theme=light] :is(.article #conclusion,.node.accent) {background:#dce8f7;border-color:#9db5d2}
-html[data-theme=light] :is(.article p,.article li,.article .lead,.hero p,.term-body,.stat small,.toc a,.status,.credentials ul,p,figcaption) {color:var(--theme-muted)}
-html[data-theme=light] :is(.section-block,.value-support,.impact,.hero,.toc,.footer,.tags span) {border-color:var(--theme-line)}
-html[data-theme=light] .outcome {border-left-color:var(--theme-accent)}
-html[data-theme=light] .readouts div {box-shadow:none}
-html[data-theme=light] .project details {box-shadow:none;background:var(--theme-raised);border-radius:6px;padding:10px 12px}
+
+html[data-theme=light] body {
+    background: var(--theme-bg);
+    color: var(--theme-text);
+}
+
+html[data-theme=light] :is(header,.project,.terminal,.stat,.article section,.metric,.diagram,.panel,details) {
+    background: var(--theme-panel);
+    border-color: var(--theme-line);
+    box-shadow: var(--theme-shadow);
+}
+
+html[data-theme=light] :is(.hero,.contact,.section-tint) {
+    background: var(--theme-raised);
+    border-color: var(--theme-line);
+}
+
+html[data-theme=light] :is(.visual,.term-head,.sidebar-note,.flow-step,.article .panel,.outcome,.node,.plot,.readouts div) {
+    background: var(--theme-raised);
+    border-color: var(--theme-line);
+}
+
+html[data-theme=light] :is(.article #conclusion,.node.accent) {
+    background: #dce8f7;
+    border-color: #9db5d2;
+}
+
+html[data-theme=light] :is(.article p,.article li,.article .lead,.hero p,.term-body,.stat small,.toc a,.status,.credentials ul,p,figcaption) {
+    color: var(--theme-muted);
+}
+
+html[data-theme=light] :is(.section-block,.value-support,.impact,.hero,.toc,.footer,.tags span) {
+    border-color: var(--theme-line);
+}
+
+html[data-theme=light] .outcome {
+    border-left-color: var(--theme-accent);
+}
+
+html[data-theme=light] .readouts div {
+    box-shadow: none;
+}
+
+html[data-theme=light] .project details {
+    box-shadow: none;
+    background: var(--theme-raised);
+    border-radius: 6px;
+    padding: 10px 12px;
+}
