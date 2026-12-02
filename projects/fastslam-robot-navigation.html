@@ -1,137 +1,109 @@
 <!DOCTYPE html>
 
 <html data-theme="dark" lang="en">
-<head><script src="../assets/js/theme.js"></script>
+<head>
+<script src="../assets/js/theme.js"></script>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Industrial AGV case study: FastSLAM 2.0, LiDAR line features, probabilistic localization and incremental mapping." name="description"/>
+<title>FastSLAM 2.0 | Yonattan Louise</title>
+<link href="../assets/css/theme.css" rel="stylesheet"/>
+<link href="../assets/css/agv.css" rel="stylesheet"/>
 <meta content="#0b111c" name="theme-color"/>
-<meta content="Contributed to FastSLAM components and mapping workflows, applying particle and Kalman filtering to probabilistic state estimation." name="description"/>
-<title>FastSLAM — Robot Navigation | Yonattan Louise</title>
-
-<link href="../assets/css/theme.css" rel="stylesheet"/><link href="../assets/css/case-study.css" rel="stylesheet"/></head>
+<link href="../assets/css/study-sidebar.css" rel="stylesheet"/>
+<link href="../assets/css/case-chrome.css" rel="stylesheet"/>
+<style>.fs-demo .plot{width:100%;height:auto;display:block;background:var(--panel,#142136);border-radius:8px}.fs-stage{margin:16px 0 8px}.fs-stage p{margin:5px 0}.fs-buttons{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:14px 0}.fs-buttons label{display:flex;align-items:center;gap:6px}.fs-buttons input[type=checkbox]{width:auto}.fs-readouts{grid-template-columns:repeat(2,minmax(0,1fr));margin:12px 0}.fs-sub{margin-top:16px}.fs-maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.fs-maps svg{width:100%;height:auto;display:block;background:var(--panel,#142136);border-radius:6px}.fs-maps p{font-size:.8rem;margin:5px 0}.fs-demo label{display:block}.fs-demo input[type=range]{width:100%}.fs-demo .fs-buttons label{display:flex}.fs-demo .legend{flex-wrap:wrap}.fs-demo .fs-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.fs-demo .plot text,.fs-maps text{font-family:system-ui,sans-serif}.fs-demo .plot,.fs-maps svg{color:#e2e8f0;background:#101c30}html[data-theme=light] .fs-demo .plot,html[data-theme=light] .fs-maps svg{color:#23354c;background:#e9f0f8}@media(max-width:650px){.fs-maps{grid-template-columns:1fr}.fs-demo .fs-controls{grid-template-columns:1fr}}</style></head>
 <body>
-<header>
+<header class="case-header">
 <nav aria-label="Main navigation" class="topnav">
-<a class="brand" href="../index.html"><span class="mark">YL</span> YONATTAN LOUISE</a>
+<a class="brand" href="../index.html#fastslam">
+<span class="mark">YL</span>
+<span class="brand-name">YONATTAN LOUISE</span>
+<span class="brand-context">/ CASE STUDY</span>
+</a>
 <div class="toplinks">
-<a href="#approach">Approach</a>
-<a href="#results">Results</a>
 <a class="back" href="../index.html#fastslam">← Back to portfolio</a>
-<button aria-label="Switch to light theme" aria-pressed="true" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" class="sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"></path></svg><svg aria-hidden="true" class="moon" viewbox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15Z"></path></svg><span class="theme-label">Light mode</span></button></div>
+<button aria-label="Switch to light theme" aria-pressed="true" class="theme-toggle" hidden="" type="button">
+<svg aria-hidden="true" class="sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"></path></svg>
+<svg aria-hidden="true" class="moon" viewbox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15Z"></path></svg>
+<span class="theme-label">Light mode</span>
+</button>
+</div>
 </nav>
 </header>
-<section class="hero">
-<div class="wrap">
-<div class="hero-inner">
-<div>
-<div class="eyebrow"><span class="dot"></span> ROBOTICS / PROBABILISTIC ESTIMATION</div>
-<p style="font-weight: 700; margin: 16px 0 0;">FastSLAM — Robot Navigation</p>
-<h1>Supporting robot localization and mapping through <span>probabilistic estimation.</span></h1>
-<p>Contributed to FastSLAM components and mapping workflows, applying particle and Kalman filtering to probabilistic state estimation.</p>
-<div class="chips">
-<span class="chip">FastSLAM</span>
-<span class="chip">Particle Filtering</span>
-<span class="chip">Kalman Filtering</span>
-<span class="chip">Robotics</span>
-</div>
-<div class="actions">
-<a class="btn primary" href="#overview">Explore project ↓</a>
-<a class="btn secondary" href="#results">View outcomes ↗</a>
-</div>
-</div>
-<div aria-label="Project summary" class="terminal">
-<div class="term-head"><span class="term-title" style="margin-left: 0;">PROJECT AT A GLANCE</span></div>
-<div class="term-body" style="font-family: inherit; font-size: 14px; line-height: 1.6;">
-<div><strong>Role</strong><br/>Senior Control Engineer</div>
-<hr/>
-<div><strong>Focus</strong><br/>Component implementation and migration</div>
-<hr/>
-<div><strong>Outcome</strong><br/><span class="ok">Contributed to robot localization and mapping functionality</span></div>
-</div>
-</div>
-</div>
-<div class="stats">
-<div class="stat">
-<strong>Localization</strong>
-<small>Probabilistic state estimation</small>
-</div>
-<div class="stat">
-<strong>Mapping</strong>
-<small>FastSLAM components</small>
-</div>
-<div class="stat">
-<strong>Engineering Contribution</strong>
-<small>Implementation and migration</small>
-</div>
-</div>
-</div>
-</section>
-<div class="wrap content">
-<aside aria-label="Case study navigation" class="side">
+<main>
+<header class="hero"><div class="eyebrow">Industrial robotics · Probabilistic estimation</div><h1>FastSLAM 2.0 — AGV Localization &amp; Mapping</h1><p class="lead">Combining vehicle kinematics, LiDAR line features and probabilistic inference to estimate vehicle pose and incrementally map industrial environments.</p><img alt="Conceptual illustration of SLAM trajectories and landmarks" class="hero-image" onerror="this.hidden=true;this.style.display='none'" src="../assets/images/projects/fastslam-robot-navigation.webp"/><div class="grid"><div class="metric"><small>Navigation algorithm</small><strong>FastSLAM 2.0</strong></div><div class="metric"><small>Environmental representation</small><strong>LiDAR line features</strong></div><div class="metric"><small>State estimation</small><strong>Particle &amp; Kalman filters</strong></div></div><div class="tags"><span>Robotics</span><span>C++</span><span>Sensor fusion</span><span>Probabilistic mapping</span></div></header>
+<div class="study-layout">
+<aside aria-label="Case study navigation" class="study-side">
 <div class="side-label">ON THIS PAGE</div>
-<nav class="toc">
-<a href="#overview">Project Context &amp; Objectives</a>
-<a href="#challenge">Engineering Challenges</a>
-<a href="#approach">Technical Approach</a>
-<a href="#development-flow">System Architecture &amp; Workflow</a>
-<a href="#ownership">Ownership &amp; Collaboration</a>
-<a href="#results">Results &amp; Technical Impact</a>
-</nav>
+<nav aria-label="On this page" class="toc"><a href="#context">Project Context &amp; Challenges</a><a href="#decision">Engineering Approach</a><a href="#modeling">Mathematical Modeling &amp; Simulation</a><a href="#mapping">Simultaneous Mapping</a><a href="#results">Engineering Impact</a><a href="#ownership">Contributions</a></nav>
+<div class="sidebar-note"><b>About this case study</b>An industrial robotics case study focused on probabilistic localization, geometric perception and simultaneous mapping. Dematic · AGV R&amp;D · 2016–2020.</div>
 </aside>
-<main class="article">
-<section id="overview">
-<h2>Project Context &amp; Objectives</h2>
-<p>Robot localization and mapping address the problem of estimating a robot’s position while representing its surroundings. My work involved FastSLAM components and mapping workflows.</p>
+<div class="study-body">
+<section id="context"><div class="eyebrow">Context</div><h2>The challenge: estimate pose in an uncertain environment</h2><p>Industrial AGVs must estimate their position and orientation as they travel through warehouses and manufacturing facilities. Vehicle motion predictions alone accumulate error because of sensor uncertainty and deviations from ideal kinematics.</p><p>As part of the AGV R&amp;D team, I contributed to the migration and implementation of FastSLAM 2.0, including particle and Kalman filtering functionality for navigation and 2D mapping.</p><div class="two"><div class="panel"><h3>Vehicle motion</h3><p class="muted">Speed, steering angle and elapsed time provide a prediction, but cannot independently eliminate accumulated drift.</p><strong style="color:var(--blue)">Predict the next pose</strong></div><div class="panel"><h3>Environmental observations</h3><p class="muted">An existing in-house LiDAR library extracts geometric lines, including their length, position and orientation.</p><strong style="color:var(--amber)">Correct using observed geometry</strong></div></div></section>
+<section id="decision"><div class="eyebrow">Engineering approach</div><h2>Combine motion, perception and probabilistic inference</h2><p>I worked on evaluating hundreds of candidate vehicle poses against the observed LiDAR features and expected environmental geometry, using Kalman filtering to combine motion predictions and measurement information. The FastSLAM 2.0 architecture also supports conditional landmark estimation and incremental map refinement.</p><div class="diagram"><div class="two"><div class="node"><strong>Vehicle motion model</strong><small>Speed · steering angle · elapsed time</small></div><div class="node"><strong>LiDAR feature extraction</strong><small>Line position · orientation · length</small></div></div><div class="arrow">↓</div><div class="node accent"><strong>Measurement-informed proposal</strong><small>Associate observed and mapped lines; combine motion and measurement uncertainty</small></div><div class="arrow">↓</div><div class="node"><strong>Particle sampling and weighting</strong><small>Evaluate candidate poses and their conditional maps</small></div><div class="arrow">↓</div><div class="two"><div class="node"><strong>Pose estimation</strong><small>Position and orientation correction</small></div><div class="node"><strong>Landmark estimation</strong><small>Initialize new lines and refine existing ones</small></div></div><div class="arrow">↓</div><div class="node accent"><strong>Resampling and next iteration</strong><small>Retain plausible trajectory–map hypotheses</small></div></div><p class="muted">This diagram describes the standard FastSLAM 2.0 workflow adapted to line features; it is not a reconstruction of the proprietary software architecture.</p></section>
+<section id="modeling"><div class="eyebrow">Mathematical modeling</div><h2>Predict, observe, correct — and map</h2><p>Explore consecutive navigation cycles. Compare motion-only drift against the estimated trajectory, inspect the measurement-informed particle cloud, and watch line landmarks appear and refine.</p>
+<div class="diagram fs-demo"><h3>Explore probabilistic localization and mapping</h3><p class="muted">A synthetic environment and 300 particles. Select a cycle and step through the stages, or play the entire sequence.</p>
+<div class="controls fs-controls"><div><label for="fs-motion">Motion uncertainty <output id="fs-motion-out"></output></label><input id="fs-motion" max="2" min="0.5" step="0.25" type="range" value="1"/></div><div><label for="fs-noise">LiDAR uncertainty <output id="fs-noise-out"></output></label><input id="fs-noise" max="2" min="0.5" step="0.25" type="range" value="1"/></div></div>
+<div class="fs-stage"><strong id="fs-stage"></strong><p aria-live="polite" class="muted" id="fs-desc"></p></div>
+<svg aria-label="Vehicle trajectories, particles and line map" class="plot" id="fs-world" role="img" viewbox="0 0 650 400"></svg>
+<div class="legend fs-legend"><span><i style="background:#94a3b8"></i>Actual geometry / truth</span><span><i style="background:#60a5fa"></i>Prediction / particles</span><span><i style="background:#f59e0b"></i>Observed lines / motion-only</span><span><i style="background:#22c55e"></i>Estimated pose / map</span></div>
+<div class="two fs-sub"><div><h3>Feature matching</h3><svg aria-label="Measured lines and expected lines in vehicle coordinates" class="plot" id="fs-match" role="img" viewbox="0 0 300 200"></svg><p class="muted" id="fs-match-note"></p></div><div><h3>Position uncertainty</h3><svg aria-label="Motion prior and measurement informed proposal marginal" class="plot" id="fs-dist" role="img" viewbox="0 0 300 200"></svg><p class="muted">Blue: motion prior · Green: measurement-informed proposal (x marginal of selected parent).</p></div></div>
+<div class="readouts fs-readouts"><div><small>Mapped lines</small><strong id="fs-count"></strong></div><div><small>Motion-only error</small><strong id="fs-odomerr"></strong></div><div><small>Estimated pose error</small><strong id="fs-poseerr"></strong></div><div><small>Heading error</small><strong id="fs-heading"></strong></div></div>
+<label for="fs-cycle">Navigation cycle <output id="fs-cycle-out"></output></label><input id="fs-cycle" max="0" min="0" step="1" type="range" value="0"/>
+<label for="fs-phase">Algorithm stage <output id="fs-phase-out"></output></label><input id="fs-phase" max="6" min="0" step="1" type="range" value="0"/>
+<div class="fs-buttons"><button id="fs-play" type="button">Play simulation</button><button id="fs-prev" type="button">Previous stage</button><button id="fs-next" type="button">Next stage</button><button id="fs-reset" type="button">Reset</button><label><input checked="" id="fs-truth" type="checkbox"/> Show ground truth</label></div>
+<figcaption>Interactive numerical teaching model, not measured project data. Uses synthetic line endpoints, known feature identities, diagonal covariance approximations and a linearized measurement-informed proposal. It demonstrates the algorithm concepts rather than reproducing production FastSLAM 2.0.</figcaption></div>
 </section>
-<section id="challenge">
-<h2>Engineering Challenges</h2>
-<p>Robot motion and observations contain uncertainty. Localization and mapping algorithms must represent that uncertainty while maintaining useful estimates of robot pose and environmental features.</p>
-</section>
-<section id="approach">
-<h2>Technical Approach</h2>
-<p>I contributed to implementation and migration of FastSLAM components, applying particle and Kalman filtering to probabilistic state estimation. The exact algorithm variant and implementation details are not specified in the available project summary.</p>
-</section>
-<section id="development-flow">
-<h2>System Architecture &amp; Workflow</h2>
-<p>This conceptual view explains the general FastSLAM principle: particles represent hypotheses about robot trajectory while conditional map estimates are updated using observations. It is not a claim about the specific proprietary implementation.</p>
-<div aria-label="Conceptual workflow" class="flow">
-<div class="flow-step"><b>1. Motion and observation inputs</b></div>
-<div aria-hidden="true" class="flow-arrow">↓</div>
-<div class="flow-step"><b>2. Particle-based trajectory hypotheses</b></div>
-<div aria-hidden="true" class="flow-arrow">↓</div>
-<div class="flow-step"><b>3. Conditional map estimation using filtering</b></div>
-<div aria-hidden="true" class="flow-arrow">↓</div>
-<div class="flow-step"><b>4. Localization and mapping estimates</b></div>
+<section id="mapping"><div class="eyebrow">Simultaneous mapping</div><h2>Different trajectories. Conditional maps.</h2><p>FastSLAM separates the trajectory posterior from conditional landmark estimates. Each particle represents a possible vehicle trajectory and maintains its own map estimate. New observations initialize landmarks or refine existing features, while the map helps constrain subsequent localization.</p><div class="diagram"><h3>Inspect three particle-specific maps</h3><p class="muted">Synchronized with the selected navigation cycle above. Each map belongs to a different sampled pose hypothesis, before resampling.</p><div class="fs-maps" id="fs-maps"></div></div><div class="two"><div class="panel"><h3>Initialize new landmarks</h3><p>Transform newly associated observations into global coordinates using the particle pose. Initialize line geometry and uncertainty.</p></div><div class="panel"><h3>Refine existing landmarks</h3><p>Use repeated observations to correct estimated geometry and update landmark covariance with Kalman filtering.</p></div></div></section>
+<section id="results"><div class="eyebrow">Results</div><h2>Engineering impact</h2><p>The navigation work combined geometric perception and probabilistic state estimation within an industrial AGV software platform.</p><div class="grid"><div class="panel"><h3>Localization</h3><p class="muted">Implemented particle and Kalman filtering functionality to support pose estimation.</p></div><div class="panel"><h3>Mapping</h3><p class="muted">Contributed to FastSLAM navigation and 2D mapping functionality.</p></div><div class="panel"><h3>Software reuse</h3><p class="muted">Leveraged existing in-house LiDAR feature extraction in the navigation approach.</p></div></div><p class="muted">All numerical results above are generated from the synthetic demonstration.</p></section>
+<section id="ownership"><h2>Contributions</h2><p>As Senior Control Engineer in Dematic’s AGV R&amp;D team, I contributed to the migration and implementation of FastSLAM 2.0, including particle filtering, Kalman filtering and integration of existing LiDAR line features for navigation. This work demonstrates hands-on experience in probabilistic robotics, vehicle kinematics, geometric perception and embedded software integration.</p></section></div>
 </div>
-</section>
-<section id="ownership">
-<h2>Ownership &amp; Collaboration</h2>
-<p>My documented contribution focused on implementation and migration of algorithm components and mapping workflows. It demonstrates technical contribution and responsibility for component-level work; a formal team leadership role is not claimed.</p>
-</section>
-<section id="results">
-<h2>Results &amp; Technical Impact</h2>
-<p>The project demonstrates experience with probabilistic robotics algorithms and software implementation for localization and mapping. No benchmark or localization accuracy is claimed.</p>
-</section>
 </main>
-</div>
-<footer class="footer">
+<footer class="footer case-footer">
 <div class="wrap foot-inner">
-<span>© Yonattan Louise · Engineering portfolio</span>
-<a href="../index.html#fastslam">Back to selected work</a>
+<span>© Yonattan Louise · Product Leadership &amp; Software Engineering</span>
+<a href="../index.html#fastslam">Portfolio</a>
 </div>
 </footer>
-<script>
-            const links = [...document.querySelectorAll('.toc a')];
-            if ('IntersectionObserver' in window) {
-                const observer = new IntersectionObserver(entries => {
-                    for (const entry of entries) {
-                        if (entry.isIntersecting) {
-                            links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
-                        }
-                    }
-                }, { rootMargin: '-16% 0px -69% 0px' });
-                document.querySelectorAll('main section[id]').forEach(section => observer.observe(section));
-            }
-        </script>
-</body>
+
+<script defer="" src="../assets/js/study-sidebar.js"></script>
+<script id="fs-code">
+(()=>{'use strict';
+const $=id=>document.getElementById('fs-'+id), N=300, phases=['Motion prediction','LiDAR observation & association','Measurement-informed proposal','Particle evaluation','Pose correction','Landmark initialization & refinement','Resampling'];
+const desc=['Predict the next pose from the preceding estimate and a noisy motion increment. The orange path integrates motion without correction.','Observe nearby line endpoints and associate them with existing landmarks. New lines are held for initialization.','Use mapped observations to update each parent’s Gaussian pose proposal before sampling.','Sample candidate poses and evaluate the likelihood of the observed features, correcting for the proposal distribution.','Select the highest-weight candidate as the displayed pose estimate; position and heading are both corrected.','Initialize newly observed line landmarks and update existing endpoints using a conditional Kalman update.','Systematic resampling copies pose–map hypotheses in proportion to their weights, ready for the next cycle.'];
+const walls=[[.5,.5,9.5,.5],[9.5,.5,9.5,5.5],[9.5,5.5,.5,5.5],[.5,5.5,.5,.5],[3,2.3,6.8,2.3],[6.8,2.3,6.8,3.7],[6.8,3.7,3,3.7],[3,3.7,3,2.3],[1.2,4.3,2.5,4.3],[7.6,1.6,8.8,1.6]];
+const route=[[1.4,1.4,0],[2.3,1.4,0],[3.3,1.4,0],[4.3,1.4,0],[5.3,1.4,0],[6.3,1.4,0],[7.4,1.4,0],[8.4,1.5,.3],[8.7,2.4,1.4],[8.7,3.4,1.57],[8.5,4.4,2],[7.5,4.7,3.05],[6.4,4.7,Math.PI],[5.3,4.7,Math.PI],[4.2,4.7,Math.PI],[3.1,4.7,Math.PI],[2,4.7,Math.PI],[1.4,4.1,-2],[1.4,3,-1.57],[1.4,2,-1.57],[1.4,1.4,0]];
+const wrap=a=>Math.atan2(Math.sin(a),Math.cos(a)), diff=(a,b)=>[a[0]-b[0],a[1]-b[1],wrap(a[2]-b[2])], clone=m=>m.map(l=>l?{v:l.v.slice(),p:l.p.slice(),n:l.n}:null);
+let seed=1;function rnd(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return (seed+.5)/4294967296}function gauss(){return Math.sqrt(-2*Math.log(rnd()))*Math.cos(2*Math.PI*rnd())}
+function local(x,g){let a=g[0]-x[0],b=g[1]-x[1],c=Math.cos(x[2]),s=Math.sin(x[2]);return [c*a+s*b,-s*a+c*b]}
+function global(x,g){let c=Math.cos(x[2]),s=Math.sin(x[2]);return [x[0]+c*g[0]-s*g[1],x[1]+s*g[0]+c*g[1]]}
+function move(x,u){let c=Math.cos(x[2]),s=Math.sin(x[2]);return [x[0]+c*u[0]-s*u[1],x[1]+s*u[0]+c*u[1],wrap(x[2]+u[2])]}
+function logN(d,p){return -.5*d.reduce((a,v,j)=>a+v*v/p[j]+Math.log(p[j]),0)}
+function rangeSeg(p,l){let dx=l[2]-l[0],dy=l[3]-l[1],t=Math.max(0,Math.min(1,((p[0]-l[0])*dx+(p[1]-l[1])*dy)/(dx*dx+dy*dy)));return Math.hypot(p[0]-l[0]-t*dx,p[1]-l[1]-t*dy)}
+let cycles=[], timer=null;
+function compute(){seed=77;let ms=+$('motion').value, ns=+$('noise').value, R=(.065*ns)**2,Q=[(.12*ms)**2,(.12*ms)**2,(.045*ms)**2];$('motion-out').textContent=ms.toFixed(2)+'×';$('noise-out').textContent=ns.toFixed(2)+'×';let pop=Array.from({length:N},()=>({x:route[0].slice(),m:[],path:[route[0].slice()]})), odom=route[0].slice(), oldBest=pop[0], op=[odom.slice()];cycles=[];
+for(let t=0;t<route.length;t++){let truth=route[t], prev=route[Math.max(0,t-1)], u=[...local(prev,truth),wrap(truth[2]-prev[2])];if(t){u[0]=u[0]*1.045+.025;u[1]+=.015;u[2]+=.022*ms;odom=move(odom,u);op.push(odom.slice())}let obs=walls.map((l,id)=>({id,l})).filter(({l})=>rangeSeg(truth,l)<2.05).map(({id,l})=>({id,z:[...local(truth,l.slice(0,2)),...local(truth,l.slice(2,4))].map(v=>v+gauss()*Math.sqrt(R))}));
+let candidates=pop.map(parent=>{let prior=move(parent.x,u), mu=prior.slice(), p=Q.slice();if(!t){p=[1e-8,1e-8,1e-8]}let pp=p.slice();for(const o of obs){let m=parent.m[o.id];if(!m)continue;for(let e=0;e<2;e++){for(let k=0;k<2;k++){let g=m.v.slice(e*2,e*2+2), h=local(mu,g),c=Math.cos(mu[2]),s=Math.sin(mu[2]),H=k===0?[-c,-s,h[1]]:[s,-c,-h[0]], r=o.z[e*2+k]-h[k], S=R+(m.p[e*2]+m.p[e*2+1])/2+H.reduce((a,v,j)=>a+v*v*p[j],0),K=H.map((v,j)=>p[j]*v/S);mu=mu.map((v,j)=>v+K[j]*r);mu[2]=wrap(mu[2]);p=p.map((v,j)=>Math.max(1e-10,v*(1-K[j]*H[j])));}}}let x=mu.map((v,j)=>v+gauss()*Math.sqrt(p[j]));x[2]=wrap(x[2]);let lw=logN(diff(x,prior),pp)-logN(diff(x,mu),p), residual=0, count=0;for(const o of obs){let m=parent.m[o.id];if(!m)continue;let h=[...local(x,m.v.slice(0,2)),...local(x,m.v.slice(2,4))];for(let k=0;k<4;k++){let e=o.z[k]-h[k],V=R+(m.p[k-k%2]+m.p[k-k%2+1])/2;lw-=.5*(e*e/V+Math.log(V));residual+=e*e;count++}}return {x,prior,pp,mu,p,lw,parent,residual:count?Math.sqrt(residual/count):0}});
+let max=Math.max(...candidates.map(c=>c.lw)),sum=candidates.reduce((a,c)=>a+Math.exp(c.lw-max),0);for(let c of candidates)c.w=Math.exp(c.lw-max)/sum;let ranked=candidates.slice().sort((a,b)=>b.w-a.w), best=ranked[0];
+for(let c of candidates){let m=clone(c.parent.m);for(let o of obs){let g=[...global(c.x,o.z.slice(0,2)),...global(c.x,o.z.slice(2,4))];if(!m[o.id])m[o.id]={v:g,p:[R,R,R,R],n:1};else{let l=m[o.id];for(let j=0;j<4;j++){let K=l.p[j]/(l.p[j]+R);l.v[j]+=K*(g[j]-l.v[j]);l.p[j]*=1-K}l.n++}}c.m=m;c.path=[...c.parent.path,c.x]}
+let offset=rnd()/N, index=0,cum=candidates[0].w;pop=Array.from({length:N},(_,j)=>{let target=offset+j/N;while(target>cum&&index<N-1)cum+=candidates[++index].w;let c=candidates[index];return {x:c.x,m:c.m,path:c.path}});cycles.push({truth,obs,best,ranked,candidates,pop,odom:odom.slice(),op:op.slice(),prior:move(oldBest.x,u),priorPath:oldBest.path,oldMap:best.parent.m});oldBest=best;}
+$('cycle').max=cycles.length-1;render()}
+const C={truth:'#94a3b8',blue:'#3b82f6',amber:'#d97706',green:'#16a34a',white:'currentColor'};const X=x=>35+x*58,Y=y=>365-y*58;
+function seg(l,col,w=2,op=1,dash=''){return `<line x1="${X(l[0])}" y1="${Y(l[1])}" x2="${X(l[2])}" y2="${Y(l[3])}" stroke="${col}" stroke-width="${w}" opacity="${op}" stroke-linecap="round" ${dash?'stroke-dasharray="'+dash+'"':''}/>`}
+function path(p,col,dash=''){return `<polyline points="${p.map(a=>X(a[0])+','+Y(a[1])).join(' ')}" stroke="${col}" stroke-width="2.2" fill="none" ${dash?'stroke-dasharray="'+dash+'"':''}/>`}
+function bot(p,col,label=''){return `<g transform="translate(${X(p[0])} ${Y(p[1])}) rotate(${-p[2]*180/Math.PI})"><rect x="-10" y="-7" width="20" height="14" rx="3" fill="${col}" stroke="currentColor" stroke-width=".7"/><path d="M0 -4 L7 0 0 4" stroke="white" stroke-width="1.5" fill="none"/></g>${label?`<text x="${X(p[0])+13}" y="${Y(p[1])-10}" font-size="11" fill="${col}">${label}</text>`:''}`}
+function mapdraw(m){return m.map(l=>l?seg(l.v,C.green,Math.max(3,Math.sqrt(l.p[0])*120),.18)+seg(l.v,C.green,2.4):'').join('')}
+function render(){if(!cycles.length)return;let t=+$('cycle').value,f=+$('phase').value,c=cycles[t],b=c.best,truth=$('truth').checked; $('stage').textContent=phases[f];$('desc').textContent=desc[f];$('cycle-out').textContent=`${t+1} / ${cycles.length}`;$('phase-out').textContent=`${f+1} / 7`;let a='';for(let i=0;i<=10;i++)a+=`<path d="M${X(i)} 15 V365" stroke="currentColor" opacity=".09"/>`;for(let i=0;i<=6;i++)a+=`<path d="M35 ${Y(i)} H615" stroke="currentColor" opacity=".09"/>`;if(truth)a+=walls.map(l=>seg(l,C.truth,4,.6)).join('')+path(route.slice(0,t+1),C.truth,'3 4');a+=mapdraw(f>=5?b.m:c.oldMap)+path(c.op,C.amber,'6 4')+path(f>=4?b.path:c.priorPath,C.green);if(f>=1&&f<=5)for(let o of c.obs){let q=f>=4?b.x:b.prior;let l=[...global(q,o.z.slice(0,2)),...global(q,o.z.slice(2,4))];a+=seg(l,C.amber,2,.85,'4 3')}
+if(f===0||f===2){let mu=f===0?b.prior:b.mu,p=f===0?b.pp:b.p;a+=`<ellipse cx="${X(mu[0])}" cy="${Y(mu[1])}" rx="${Math.max(2,2*Math.sqrt(p[0])*58)}" ry="${Math.max(2,2*Math.sqrt(p[1])*58)}" fill="${C.blue}" fill-opacity=".13" stroke="${C.blue}" stroke-dasharray="4 3"/>`}
+if(f>=2){let list=f===6?c.pop:c.candidates;for(let p of list){let k=f>=3&&f<6?Math.sqrt(p.w/b.w):.35;a+=`<circle cx="${X(p.x[0])}" cy="${Y(p.x[1])}" r="${1.2+2*k}" fill="${f===6||k>.45?C.green:C.blue}" opacity="${.22+.65*k}"/>`}}
+if(truth)a+=bot(c.truth,C.truth);a+=bot(c.odom,C.amber)+bot(f>=4?b.x:b.prior,f>=4?C.green:C.blue);if(f>=4)a+=seg([b.prior[0],b.prior[1],b.x[0],b.x[1]],C.blue,2,1,'3 3');a+='<text x="35" y="390" fill="currentColor" font-size="12">Synthetic environment · metres</text>';$('world').innerHTML=a;
+let q=f>=4?b.x:b.prior, M=(p)=>[150+p[0]*20,100-p[1]*20], ml=(l,col,dash='')=>{let a=M(l.slice(0,2)),b=M(l.slice(2,4));return `<path d="M${a.join(' ')} L${b.join(' ')}" stroke="${col}" stroke-width="2.5" fill="none" ${dash?'stroke-dasharray="'+dash+'"':''}/>`};let m='<path d="M150 8 V192 M8 100 H292" stroke="currentColor" opacity=".15"/><circle cx="150" cy="100" r="5" fill="'+C.blue+'"/>';let associated=0;if(f>=1)for(let o of c.obs){m+=ml(o.z,C.amber,'4 3');let l=c.oldMap[o.id];if(l){associated++;let h=[...local(q,l.v.slice(0,2)),...local(q,l.v.slice(2,4))];m+=ml(h,C.green);for(let k of [0,2]){let v=M(o.z.slice(k,k+2)),w=M(h.slice(k,k+2));m+=`<path d="M${v.join(' ')} L${w.join(' ')}" stroke="currentColor" opacity=".45" stroke-dasharray="2 2"/>`}}}$('match').innerHTML=m;$('match-note').textContent=f<1?'Awaiting LiDAR observations.':`${associated} associated lines · ${c.obs.length-associated} new lines. Amber: observed; green: expected.`;
+let lo=b.prior[0]-.6,hi=b.prior[0]+.6;lo=Math.min(lo,b.mu[0]-.6);hi=Math.max(hi,b.mu[0]+.6);let peak=1/Math.sqrt(Math.min(b.pp[0],b.p[0]));function curve(mu,p,col){let d='';for(let i=0;i<=120;i++){let v=lo+(hi-lo)*i/120,y=Math.exp(-.5*(v-mu)**2/p)/Math.sqrt(p)/peak;d+=(i?' L':'M')+(20+i*260/120)+' '+(170-y*140)}return `<path d="${d}" stroke="${col}" stroke-width="2.5" fill="none"/>`}$('dist').innerHTML='<path d="M20 15 V170 H280" stroke="currentColor" opacity=".4" fill="none"/>'+curve(b.prior[0],b.pp[0],C.blue)+(f>=2?curve(b.mu[0],b.p[0],C.green):'')+`<text x="20" y="190" fill="currentColor" font-size="10">${lo.toFixed(1)} m</text><text x="250" y="190" fill="currentColor" font-size="10">${hi.toFixed(1)} m</text>`;
+$('count').textContent=(f>=5?b.m:c.oldMap).filter(Boolean).length+' / '+walls.length;$('odomerr').textContent=truth?Math.hypot(...diff(c.odom,c.truth).slice(0,2)).toFixed(2)+' m':'Hidden';$('poseerr').textContent=truth?Math.hypot(...diff(f>=4?b.x:b.prior,c.truth).slice(0,2)).toFixed(2)+' m':'Hidden';$('heading').textContent=truth?(Math.abs(diff(f>=4?b.x:b.prior,c.truth)[2])*180/Math.PI).toFixed(1)+'°':'Hidden';$('maps').innerHTML=[b,c.ranked[Math.floor(N*.5)],c.ranked[N-1]].map((p,i)=>`<div><p><strong>${['Highest weight','Middle weight','Lowest weight'][i]}</strong></p><svg viewBox="0 0 650 400" role="img" aria-label="Conditional map">${truth?walls.map(l=>seg(l,C.truth,4,.45,'4 4')).join(''):''}${mapdraw(p.m)}${path(p.path,C.blue)}${bot(p.x,C.blue)}</svg><p>Weight: ${(p.w*100).toPrecision(3)}%</p></div>`).join('')}
+function stop(){if(timer!==null){clearInterval(timer);timer=null}$('play').textContent='Play simulation'}function next(dir=1){let k=+$('cycle').value*7+ +$('phase').value+dir;k=Math.max(0,Math.min(cycles.length*7-1,k));$('cycle').value=Math.floor(k/7);$('phase').value=k%7;render();if(k===cycles.length*7-1)stop()}
+$('play').onclick=()=>{if(timer!==null)return stop();if(+$('cycle').value===cycles.length-1&&+$('phase').value===6){$('cycle').value=0;$('phase').value=0;render()}$('play').textContent='Pause';timer=setInterval(()=>next(),430)};$('next').onclick=()=>{stop();next()};$('prev').onclick=()=>{stop();next(-1)};$('reset').onclick=()=>{stop();$('cycle').value=0;$('phase').value=0;render()};for(let id of ['cycle','phase','truth'])$(id).oninput=()=>{stop();render()};for(let id of ['motion','noise'])$(id).oninput=()=>{stop();compute()};compute();
+})();
+
+</script></body>
 </html>
