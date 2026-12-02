@@ -377,24 +377,53 @@
             }
         </style>
         <link href="./study-sidebar.css" rel="stylesheet"/>
+        <link href="./case-chrome.css" rel="stylesheet"/>
     </head>
     <body>
-        <header>
-            <nav class="wrap"><a href="index.html">← Back to portfolio</a><button aria-label="Switch to light theme" aria-pressed="true" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" class="sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"></path></svg><svg aria-hidden="true" class="moon" viewbox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15Z"></path></svg><span class="theme-label">Light mode</span></button></nav>
+        <header class="case-header">
+            <nav class="topnav" aria-label="Main navigation">
+                <a class="brand" href="index.html">
+                    <span class="mark">YL</span>
+                    <span class="brand-name">YONATTAN LOUISE</span>
+                    <span class="brand-context">/ CASE STUDY</span>
+                </a>
+                <div class="toplinks">
+                    <a class="back" href="index.html">← Back to portfolio</a>
+                    <button aria-label="Switch to light theme" aria-pressed="true" class="theme-toggle" hidden="" type="button">
+                        <svg aria-hidden="true" class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"></path></svg>
+                        <svg aria-hidden="true" class="moon" viewBox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15Z"></path></svg>
+                        <span class="theme-label">Light mode</span>
+                    </button>
+                </div>
+            </nav>
         </header>
         <main class="wrap">
-            <section class="hero">
-                <div class="eyebrow">Software Engineering / Open-Source Kernel Development</div>
+            <section class="hero profiler-intro">
+                <div class="eyebrow">Software Engineering · Open-Source Kernel Development</div>
                 <h1>Zephyr RTOS — Kernel Event Logging &amp; Profiling</h1>
-                <p class="lead">Designed and implemented kernel-level event logging and profiling capabilities to help developers observe real-time execution across ARM and x86 architectures.</p>
-                <p class="muted">Intel · C · Embedded Systems · RTOS Kernel Development</p>
-                <div class="actions"><a class="btn" href="https://github.com/zephyrproject-rtos/zephyr/commit/8c85c15a2f" rel="noopener" target="_blank">View original implementation ↗</a><a class="btn" href="https://github.com/zephyrproject-rtos/zephyr" rel="noopener" target="_blank">Zephyr repository ↗</a></div>
-            </section>
-            <section class="panel">
+                <p class="lead">Designed and implemented kernel-level event logging and profiling capabilities for Zephyr RTOS, enabling the team to introduce a complex new feature across ARM and x86 architectures.</p>
+                <p class="lead">Leveraged existing kernel functionality wherever possible to minimize the additional runtime overhead, a critical design consideration for resource-constrained IoT devices.</p>
+                <p class="muted intro-role">Intel · Embedded Software Engineering</p>
                 <div class="grid">
-                    <div class="stat"><strong>8</strong><span class="muted">Related contributions identified</span></div>
-                    <div class="stat"><strong>ARM &amp; x86</strong><span class="muted">Processor architectures</span></div>
-                    <div class="stat"><strong>3</strong><span class="muted">Core kernel event categories</span></div>
+                    <div class="metric">
+                        <small>Technical expertise</small>
+                        <strong>Deep Kernel Understanding</strong>
+                    </div>
+                    <div class="metric">
+                        <small>Engineering achievement</small>
+                        <strong>Complex Feature Integration</strong>
+                    </div>
+                    <div class="metric">
+                        <small>Design strategy</small>
+                        <strong>Performance-Conscious Design</strong>
+                    </div>
+                </div>
+                <div class="tags">
+                    <span class="tag">C</span>
+                    <span class="tag">RTOS Kernel Development</span>
+                    <span class="tag">ARM &amp; x86</span>
+                    <span class="tag">Embedded Systems</span>
+                    <span class="tag">Open-Source Development</span>
                 </div>
             </section>
             <div class="study-layout">
@@ -539,7 +568,12 @@
                 </div>
             </div>
         </main>
-        <footer class="wrap">Yonattan Louise · Software Engineering · <a href="index.html">Portfolio</a></footer>
+        <footer class="footer case-footer">
+            <div class="wrap foot-inner">
+                <span>© Yonattan Louise · Product Leadership &amp; Software Engineering</span>
+                <a href="index.html">Portfolio</a>
+            </div>
+        </footer>
         <script>
             const svg = document.getElementById('trace'), ns = 'http://www.w3.org/2000/svg';
             function el(tag, attrs, content) { const n = document.createElementNS(ns, tag); Object.entries(attrs).forEach(([k, v]) => n.setAttribute(k, v)); if (content !== undefined)

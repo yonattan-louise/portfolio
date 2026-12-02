@@ -9,8 +9,14 @@
         else
             a.removeAttribute('aria-current'); });
     }
+    const header = document.querySelector('body > header');
+    function measureHeader() {
+        if (header && header.classList.contains('case-header')) {
+            document.documentElement.style.setProperty('--case-header-height', `${header.offsetHeight}px`);
+        }
+    }
     function update() {
-        const header = document.querySelector('body > header');
+        measureHeader();
         const offset = header && getComputedStyle(header).position === 'sticky' ? header.getBoundingClientRect().bottom + 32 : 64;
         let index = 0;
         sections.forEach((s, i) => { if (s.getBoundingClientRect().top <= offset)
@@ -29,5 +35,8 @@
     window.addEventListener('load', schedule);
     window.addEventListener('hashchange', schedule);
     document.addEventListener('toggle', schedule, true);
+    if (header && typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(schedule).observe(header);
+    }
     update();
 })();
