@@ -146,11 +146,15 @@
                                     <div class="node accent">
                                         Common motion
                                         <div class="formula">R = L / tan δ<br/>v = v<sub>s</sub> cos δ<br/>ω = v<sub>s</sub> sin δ / L</div>
+                                        <div class="formula">Bω = (B/L) v<sub>s</sub> sin δ</div>
+                                        <small>Difference between right and left wheel velocities</small>
                                     </div>
                                     <div class="arrow">↓</div>
                                     <div class="node">
                                         Differential-drive commands
                                         <div class="formula">v<sub>L</sub> = v − Bω/2<br/>v<sub>R</sub> = v + Bω/2</div>
+                                        <small>Expanded in terms of the original inputs</small>
+                                        <div class="formula">v<sub>L</sub> = v<sub>s</sub>[cos δ − (B/2L) sin δ]<br/>v<sub>R</sub> = v<sub>s</sub>[cos δ + (B/2L) sin δ]</div>
                                     </div>
                                 </div>
                                 <div class="flow">
@@ -160,15 +164,49 @@
                                     <div class="node accent">
                                         Common motion
                                         <div class="formula">v = (v<sub>R</sub> + v<sub>L</sub>)/2<br/>ω = (v<sub>R</sub> − v<sub>L</sub>)/B<br/>R = v/ω</div>
+                                        <div class="formula">Lω = (L/B)(v<sub>R</sub> − v<sub>L</sub>)</div>
+                                        <small>Lateral velocity of the virtual front wheel</small>
                                     </div>
                                     <div class="arrow">↓</div>
                                     <div class="node">
                                         Virtual tricycle feedback
                                         <div class="formula">δ = atan2(Lω, v)<br/>v<sub>s</sub> = √(v² + (Lω)²)</div>
+                                        <small>Expanded in terms of measured wheel velocities</small>
+                                        <div class="formula" style="overflow-wrap:anywhere;white-space:normal">δ = atan2((L/B)(v<sub>R</sub> − v<sub>L</sub>), (v<sub>R</sub> + v<sub>L</sub>)/2)<br/>v<sub>s</sub> = √[((v<sub>R</sub> + v<sub>L</sub>)/2)² + ((L/B)(v<sub>R</sub> − v<sub>L</sub>))²]</div>
                                     </div>
                                 </div>
                             </div>
-                            <p class="muted" style="margin:18px 0 0">L is the virtual wheelbase; B is the differential-drive track width. δ is steering angle and v<sub>s</sub> is steering wheel linear speed. Equations assume ideal rolling and matched axle reference points. The reverse mapping shown uses a forward-motion convention; reverse driving, standstill, steering limits and rotation in place require appropriate handling. Straight travel has zero angular velocity and infinite curve radius; at standstill the motion-derived radius is undefined.</p>
+                            <h3 style="margin-top:24px">Variable definitions</h3>
+                            <div style="overflow-x:auto">
+                                <table style="width:100%;border-collapse:collapse;text-align:left;font-size:.9rem">
+                                    <thead><tr><th scope="col">Variable</th><th scope="col">Description</th><th scope="col">Unit</th></tr></thead>
+                                    <tbody>
+                                        <tr><th scope="row" style="padding:7px 10px 7px 0;border-top:1px solid var(--line)">L</th><td style="padding:7px 10px;border-top:1px solid var(--line)">Virtual tricycle wheelbase</td><td style="padding:7px 0;border-top:1px solid var(--line);white-space:nowrap">m</td></tr>
+                                        <tr><th scope="row" style="padding:7px 10px 7px 0;border-top:1px solid var(--line)">B</th><td style="padding:7px 10px;border-top:1px solid var(--line)">Physical differential-drive track width</td><td style="padding:7px 0;border-top:1px solid var(--line);white-space:nowrap">m</td></tr>
+                                        <tr><th scope="row" style="padding:7px 10px 7px 0;border-top:1px solid var(--line)">δ</th><td style="padding:7px 10px;border-top:1px solid var(--line)">Virtual steering angle</td><td style="padding:7px 0;border-top:1px solid var(--line);white-space:nowrap">rad</td></tr>
+                                        <tr><th scope="row" style="padding:7px 10px 7px 0;border-top:1px solid var(--line)">v<sub>s</sub></th><td style="padding:7px 10px;border-top:1px solid var(--line)">Virtual traction wheel linear velocity</td><td style="padding:7px 0;border-top:1px solid var(--line);white-space:nowrap">m/s</td></tr>
+                                        <tr><th scope="row" style="padding:7px 10px 7px 0;border-top:1px solid var(--line)">v<sub>L</sub>, v<sub>R</sub></th><td style="padding:7px 10px;border-top:1px solid var(--line)">Left and right wheel linear velocities</td><td style="padding:7px 0;border-top:1px solid var(--line);white-space:nowrap">m/s</td></tr>
+                                        <tr><th scope="row" style="padding:7px 10px 7px 0;border-top:1px solid var(--line)">v</th><td style="padding:7px 10px;border-top:1px solid var(--line)">Axle midpoint longitudinal velocity</td><td style="padding:7px 0;border-top:1px solid var(--line);white-space:nowrap">m/s</td></tr>
+                                        <tr><th scope="row" style="padding:7px 10px 7px 0;border-top:1px solid var(--line)">ω</th><td style="padding:7px 10px;border-top:1px solid var(--line)">Vehicle angular velocity</td><td style="padding:7px 0;border-top:1px solid var(--line);white-space:nowrap">rad/s</td></tr>
+                                        <tr><th scope="row" style="padding:7px 10px 7px 0;border-top:1px solid var(--line)">R</th><td style="padding:7px 10px;border-top:1px solid var(--line)">Signed turning radius</td><td style="padding:7px 0;border-top:1px solid var(--line);white-space:nowrap">m</td></tr>
+                                        <tr><th scope="row" style="padding:7px 10px 7px 0;border-top:1px solid var(--line)">Bω</th><td style="padding:7px 10px;border-top:1px solid var(--line)">Right minus left wheel velocity</td><td style="padding:7px 0;border-top:1px solid var(--line);white-space:nowrap">m/s</td></tr>
+                                        <tr><th scope="row" style="padding:7px 10px 7px 0;border-top:1px solid var(--line)">Lω</th><td style="padding:7px 10px;border-top:1px solid var(--line)">Virtual front wheel lateral velocity</td><td style="padding:7px 0;border-top:1px solid var(--line);white-space:nowrap">m/s</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <h3 style="margin-top:24px">Straight-line motion: special cases</h3>
+                            <p>Straight-line motion is handled as a special case, bypassing the curve radius calculation. When the tricycle steering angle is zero, both differential-drive wheels are commanded at the same linear velocity as the tricycle traction wheel. Conversely, when both differential-drive wheels have equal linear velocities, the virtual steering angle is set to zero and the virtual traction wheel velocity is set to their common velocity. This simplifies the bidirectional transformation and avoids division by zero.</p>
+                            <div class="two">
+                                <div class="node">
+                                    <strong>Forward · Commands</strong>
+                                    <div class="formula">If δ = 0:<br/>v<sub>L</sub> = v<sub>R</sub> = v<sub>s</sub></div>
+                                </div>
+                                <div class="node">
+                                    <strong>Reverse · Feedback</strong>
+                                    <div class="formula">If v<sub>L</sub> = v<sub>R</sub>:<br/>δ = 0<br/>v<sub>s</sub> = v<sub>L</sub> = v<sub>R</sub></div>
+                                </div>
+                            </div>
+                            <p class="muted" style="margin:18px 0 0">Equations assume ideal rolling and matched axle reference points, with positive angular velocity counterclockwise. The reverse mapping shown uses a forward-motion convention; reverse driving requires steering-angle normalization and signed traction velocity. Steering limits must be respected. Rotation in place corresponds to zero radius and requires ±90° virtual steering. The wheel commands are calculated from v and ω directly, avoiding division by the curve radius.</p>
                         </details>
                     </section>
                     <section id="results">
