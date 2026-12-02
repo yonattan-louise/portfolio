@@ -18,9 +18,9 @@ body > .case-header > .topnav {
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    max-width: 1230px;
+    max-width: 1160px;
     margin: 0 auto;
-    padding: 12px 26px !important;
+    padding: 12px 32px !important;
     gap: 12px 18px;
 }
 
@@ -100,9 +100,9 @@ body > footer.case-footer {
     align-items: center;
     gap: 12px 20px;
     flex-wrap: wrap;
-    max-width: 1230px;
+    max-width: 1160px;
     margin: 0 auto;
-    padding: 0 26px;
+    padding: 0 32px;
 }
 
 .case-footer .foot-inner a {
@@ -214,10 +214,10 @@ html[data-theme] .profiler-intro .metric {
     }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
     body > .case-header > .topnav,
     .case-footer .foot-inner {
-        padding-inline: 17px !important;
+        padding-inline: 22px !important;
     }
 
     .case-header .brand-context {

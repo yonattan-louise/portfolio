@@ -1,27 +1,27 @@
 <!DOCTYPE html>
 <html data-theme="dark" lang="en">
     <head>
-        <script src="./theme.js"></script>
+        <script src="../assets/js/theme.js"></script>
         <meta charset="utf-8"/>
         <meta content="width=device-width,initial-scale=1" name="viewport"/>
         <meta content="Industrial AGV case study: bidirectional kinematic adaptation and reuse of mature tricycle motion control software." name="description"/>
         <title>Differential Drive AGV | Yonattan Louise</title>
-        <link href="./theme.css" rel="stylesheet"/>
-        <link href="./agv.css" rel="stylesheet"/>
+        <link href="../assets/css/theme.css" rel="stylesheet"/>
+        <link href="../assets/css/agv.css" rel="stylesheet"/>
         <meta content="#0b111c" name="theme-color"/>
-        <link href="./study-sidebar.css" rel="stylesheet"/>
-        <link href="./case-chrome.css" rel="stylesheet"/>
+        <link href="../assets/css/study-sidebar.css" rel="stylesheet"/>
+        <link href="../assets/css/case-chrome.css" rel="stylesheet"/>
     </head>
     <body>
         <header class="case-header">
             <nav class="topnav" aria-label="Main navigation">
-                <a class="brand" href="index.html">
+                <a class="brand" href="../index.html">
                     <span class="mark">YL</span>
                     <span class="brand-name">YONATTAN LOUISE</span>
                     <span class="brand-context">/ CASE STUDY</span>
                 </a>
                 <div class="toplinks">
-                    <a class="back" href="index.html">← Back to portfolio</a>
+                    <a class="back" href="../index.html">← Back to portfolio</a>
                     <button aria-label="Switch to light theme" aria-pressed="true" class="theme-toggle" hidden="" type="button">
                         <svg aria-hidden="true" class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"></path></svg>
                         <svg aria-hidden="true" class="moon" viewBox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15Z"></path></svg>
@@ -35,9 +35,9 @@
                 <div class="eyebrow">Industrial robotics · Embedded software</div>
                 <h1>Differential Drive AGV</h1>
                 <p class="lead">Kinematic adaptation and software reuse: enabling a new differential-drive vehicle to operate with a mature tricycle-based motion control platform.</p>
-                <img alt="Concept illustration of a differential-drive AGV transporting windshields in an industrial aisle" class="hero-image" loading="lazy" onerror="this.hidden=true;this.style.display='none'" src="./images/Windshield-Loaded_AGV_in_Factory_Aisle.png"/>
+                <img alt="Concept illustration of a differential-drive AGV transporting windshields in an industrial aisle" class="hero-image" loading="lazy" onerror="this.hidden=true;this.style.display='none'" src="../assets/images/projects/differential-drive-agv.webp"/>
                 <!-- Optional: set src to your existing AGV image or GIF relative to this HTML file. -->
-                <!-- <img class="hero-image" src="images/your-agv-image.gif" alt="Differential-drive AGV transporting material in an industrial aisle"> -->
+                <!-- <img class="hero-image" src="../assets/images/projects/your-agv-image.gif" alt="Differential-drive AGV transporting material in an industrial aisle"> -->
                 <div class="grid">
                     <div class="metric"><small>Positioning accuracy</small><strong>&lt;10 cm</strong></div>
                     <div class="metric"><small>Engineering strategy</small><strong>Software reuse</strong></div>
@@ -53,7 +53,7 @@
                 </aside>
                 <div class="study-body">
                     <section id="context">
-                        <div class="eyebrow">01 · Context</div>
+                        <div class="eyebrow">Context</div>
                         <h2>The challenge: a new vehicle, an existing platform</h2>
                         <p>The AGV software platform had evolved through numerous feature additions and improvements to its tricycle-based implementation. The differential-drive implementation had not received the same updates.</p>
                         <p>Bringing the differential-drive software to the same level of functionality would have required considerable development, integration and validation effort.</p>
@@ -71,7 +71,7 @@
                         </div>
                     </section>
                     <section id="decision">
-                        <div class="eyebrow">02 · Engineering decision</div>
+                        <div class="eyebrow">Engineering decision</div>
                         <h2>Adapt the kinematics, not the entire software platform</h2>
                         <p>I designed and implemented a bidirectional kinematic interface that allowed the existing tricycle controller to operate the differential-drive vehicle as a virtual tricycle.</p>
                         <p>Instead of porting missing features, the interface translates control commands and hardware feedback between the two vehicle models. This keeps the existing controller operating in its original representation.</p>
@@ -100,7 +100,7 @@
                         </div>
                     </section>
                     <section id="modeling">
-                        <div class="eyebrow">03 · Mathematical modeling</div>
+                        <div class="eyebrow">Mathematical modeling</div>
                         <h2>Different vehicles. Equivalent motion.</h2>
                         <p>Both vehicle models can follow the same ideal trajectory when their reference points share the same linear velocity, angular velocity and curve radius. The kinematic interface uses this common representation to translate between the models.</p>
                         <div class="diagram">
@@ -172,7 +172,7 @@
                         </details>
                     </section>
                     <section id="results">
-                        <div class="eyebrow">04 · Results</div>
+                        <div class="eyebrow">Results</div>
                         <h2>Engineering impact</h2>
                         <p>The new differential-drive AGV was able to operate using the existing tricycle-based motion control software, supporting precise autonomous material transportation in narrow industrial aisles.</p>
                         <div class="grid">
@@ -201,10 +201,10 @@
         <footer class="footer case-footer">
             <div class="wrap foot-inner">
                 <span>© Yonattan Louise · Product Leadership &amp; Software Engineering</span>
-                <a href="index.html">Portfolio</a>
+                <a href="../index.html">Portfolio</a>
             </div>
         </footer>
-        <script defer="True" src="./agv.js"></script>
-        <script defer="" src="./study-sidebar.js"></script>
+        <script defer="True" src="../assets/js/agv.js"></script>
+        <script defer="" src="../assets/js/study-sidebar.js"></script>
     </body>
 </html>

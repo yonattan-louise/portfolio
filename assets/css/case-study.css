@@ -52,7 +52,7 @@ header {
 }
 
 .topnav {
-    max-width: 1230px;
+    max-width: 1160px;
     padding: 13px 26px;
     margin: auto;
     display: flex;
@@ -108,8 +108,8 @@ header {
 }
 
 .wrap {
-    max-width: 1230px;
-    padding: 0 26px;
+    max-width: 1160px;
+    padding: 0 32px;
     margin: auto;
 }
 
@@ -782,4 +782,11 @@ html[data-theme="dark"] .toc a.active {
 .toc a:focus-visible {
     outline: 2px solid var(--blue, #2563eb);
     outline-offset: 2px;
+}
+
+/* Match the portfolio content gutters at smaller viewport sizes. */
+@media (max-width: 760px) {
+    .wrap {
+        padding-inline: 22px;
+    }
 }

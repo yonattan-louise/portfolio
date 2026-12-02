@@ -421,3 +421,13 @@
             }
         
 html[data-theme=dark] body{color:var(--theme-text);background:var(--theme-bg)}html[data-theme=dark] :is(header,.project,.btn:not(.primary),.filters button){background:var(--theme-panel);border-color:var(--theme-line)}html[data-theme=dark] :is(.hero,.contact,.section-tint,.visual,.portrait,.logo){background:var(--theme-raised);border-color:var(--theme-line)}html[data-theme=dark] :is(.section-block,.value-support,.impact){border-color:var(--theme-line)}html[data-theme=dark] :is(p,.links a,.credentials ul,.status,footer,.visual span,.filters button){color:var(--theme-muted)}html[data-theme=dark] :is(a,.logo,.eyebrow,.category,.role,.value-icon,.value-label,.value-support,.project-role,.project summary){color:var(--theme-accent)}html[data-theme=dark] .brand{color:var(--theme-text)}html[data-theme=dark] :is(.primary,.filters button[aria-pressed=true]){background:var(--theme-button);color:white;border-color:var(--theme-button)}html[data-theme=dark] .visual.project-photo span{background:rgba(11,17,28,.88);color:var(--theme-text)}.links{align-items:center}.project{background:var(--theme-panel)}
+/* Align selected work with the rest of the landing page. */
+.work.wrap {
+    padding-inline: 32px;
+}
+
+@media (max-width: 760px) {
+    .work.wrap {
+        padding-inline: 22px;
+    }
+}
