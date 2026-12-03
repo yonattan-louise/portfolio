@@ -1,164 +1,156 @@
 <!DOCTYPE html>
+
 <html data-theme="dark" lang="en">
-    <head>
-        <script src="../assets/js/theme.js"></script>
-        <meta charset="utf-8"/>
-        <meta content="width=device-width,initial-scale=1" name="viewport"/>
-        <meta content="Industrial voice assistant case study: customer discovery, hybrid RAG retrieval and rapid proof-of-concept development." name="description"/>
-        <title>Intelligent Industrial Voice Assistant | Yonattan Louise</title>
-        <link href="../assets/css/theme.css" rel="stylesheet"/>
-        <link href="../assets/css/agv.css" rel="stylesheet"/>
-        <meta content="#0b111c" name="theme-color"/>
-        <link href="../assets/css/study-sidebar.css" rel="stylesheet"/>
-        <link href="../assets/css/case-chrome.css" rel="stylesheet"/>
-    </head>
-    <body>
-        <header class="case-header">
-            <nav class="topnav" aria-label="Main navigation">
-                <a class="brand" href="../index.html#voice-assistant">
-                    <span class="mark">YL</span>
-                    <span class="brand-name">YONATTAN LOUISE</span>
-                    <span class="brand-context">/ CASE STUDY</span>
-                </a>
-                <div class="toplinks">
-                    <a class="back" href="../index.html#voice-assistant">← Back to portfolio</a>
-                    <button aria-label="Switch to light theme" aria-pressed="true" class="theme-toggle" hidden="" type="button">
-                        <svg aria-hidden="true" class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"></path></svg>
-                        <svg aria-hidden="true" class="moon" viewBox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15Z"></path></svg>
-                        <span class="theme-label">Light mode</span>
-                    </button>
-                </div>
-            </nav>
-        </header>
-        <main>
-            <header class="hero">
-                <div class="eyebrow">Applied AI · Product discovery · Industrial applications</div>
-                <h1>Intelligent Industrial Voice Assistant</h1>
-                <p class="lead">A customer-driven AI initiative exploring conversational access to operational knowledge to help new employees become productive sooner.</p>
-                <img alt="Concept illustration of an industrial employee receiving voice-guided operational assistance" class="hero-image" loading="lazy" onerror="this.hidden=true;this.style.display='none'" src="../assets/images/projects/intelligent-voice-assistant.webp"/>
-                <div class="grid">
-                    <div class="metric"><small>Customer discovery</small><strong>30+ companies</strong></div>
-                    <div class="metric"><small>Technical approach</small><strong>Hybrid RAG</strong></div>
-                    <div class="metric"><small>Development stage</small><strong>Rapid PoC</strong></div>
-                </div>
-                <div class="tags"><span>Customer discovery</span><span>Retrieval-augmented generation</span><span>Semantic search</span><span>Local LLMs</span><span>Conversational AI</span></div>
-            </header>
-            <div class="study-layout">
-                <aside aria-label="Case study navigation" class="study-side">
-                    <div class="side-label">ON THIS PAGE</div>
-                    <nav aria-label="On this page" class="toc"><a href="#context">Market Research &amp; Problem</a><a href="#solution">Proposed Solution</a><a href="#validation">Product Validation Strategy</a><a href="#challenges">Technical Challenges &amp; Solutions</a><a href="#impact">Expected Business Value</a><a href="#ownership">Contributions &amp; Current Status</a></nav>
-                    <div class="sidebar-note"><b>About this case study</b>A customer-driven AI proof of concept connecting market discovery, product validation and applied software engineering to address workforce productivity challenges.</div>
-                </aside>
-                <div class="study-body">
-                    <section id="context">
-                        <div class="eyebrow">Market research</div>
-                        <h2>Start with a real customer problem</h2>
-                        <p>I conducted market research and interviewed more than 30 companies to identify operational challenges that could be addressed through artificial intelligence.</p>
-                        <p>One of the most significant challenges identified was high employee turnover and the resulting need to continuously train new personnel. New employees require guidance while developing the knowledge and experience needed to perform their tasks independently.</p>
-                        <div class="two">
-                            <div class="panel"><h3>Workforce turnover</h3><p class="muted">Recurring onboarding and training efforts as new employees join the workforce.</p><strong style="color:var(--amber)">Less effective productive time</strong></div>
-                            <div class="panel"><h3>Operational knowledge</h3><p class="muted">New employees depend on experienced colleagues or supervisors to access and understand procedures.</p><strong style="color:var(--blue)">Opportunity for on-demand guidance</strong></div>
-                        </div>
-                    </section>
-                    <section id="solution">
-                        <div class="eyebrow">Proposed solution</div>
-                        <h2>Make operational knowledge accessible through conversation</h2>
-                        <p>The concept is an AI-powered industrial voice assistant that allows employees to request procedures and ask follow-up questions naturally, as if they were speaking with an experienced trainer or supervisor.</p>
-                        <p>Using existing technical documentation, the assistant is designed to provide contextual, step-by-step guidance while employees focus on performing their tasks. The objective is to increase the effective productive time of new employees, not to replace required training or supervision.</p>
-                        <div class="diagram" role="group" aria-label="Intended employee interaction">
-                            <div class="node"><strong>Employee asks a question</strong><small>Natural voice interaction during a task</small></div>
-                            <div class="arrow" aria-hidden="true">↓</div>
-                            <div class="node accent"><strong>Industrial AI assistant</strong><small>Conversation context and retrieval from technical documentation</small></div>
-                            <div class="arrow" aria-hidden="true">↓</div>
-                            <div class="node"><strong>Relevant procedural guidance</strong><small>Step-by-step instructions, follow-up questions and document references</small></div>
-                            <figcaption>Target interaction for the proof of concept; not a claim of completed voice integration.</figcaption>
-                        </div>
-                    </section>
-                    <section id="validation">
-                        <div class="eyebrow">Product validation</div>
-                        <h2>Validate customer value before scaling investment</h2>
-                        <p>I am developing a rapid proof of concept to test whether conversational access to operational knowledge delivers sufficient measurable value to potential customers before investing in a production-ready solution.</p>
-                        <div class="grid">
-                            <div class="panel"><h3>Discover</h3><p class="muted">Identify customer problems through market research and interviews.</p></div>
-                            <div class="panel"><h3>Prototype</h3><p class="muted">Build the essential functionality needed to test the proposed solution.</p></div>
-                            <div class="panel"><h3>Validate</h3><p class="muted">Evaluate customer benefit and use the findings to guide further investment.</p></div>
-                        </div>
-                    </section>
-                    <section id="challenges">
-                        <div class="eyebrow">Engineering challenges</div>
-                        <h2>Three key challenges and engineering approaches</h2>
-                        <h3>Accurate information retrieval — Hybrid RAG strategy</h3>
-                        <p><strong>Challenge:</strong> Conventional fixed-size chunking and semantic search can retrieve relevant fragments while losing the structure, sequence and completeness of operational procedures.</p>
-                        <p><strong>Approach:</strong> Designed a hybrid retrieval strategy that combines semantic search over paragraph-level content with structured procedure retrieval. This supports both specific technical questions and requests for complete procedures.</p>
-                        <div class="grid">
-                            <div class="panel"><h3>Semantic search</h3><p class="muted">Vector embeddings identify relevant content based on the meaning of the question rather than exact keyword matching.</p></div>
-                            <div class="panel"><h3>Paragraph-based chunking</h3><p class="muted">Preserves meaningful units of information instead of splitting content at arbitrary boundaries.</p></div>
-                            <div class="panel"><h3>Procedure hierarchy</h3><p class="muted">Structured outlines preserve the relationships, order and context of procedural sections.</p></div>
-                        </div>
-                        <div class="diagram" role="group" aria-label="Conceptual hybrid retrieval architecture">
-                            <h3>Hybrid retrieval architecture</h3>
-                            <div class="node"><strong>Employee question</strong><small>Natural language query and conversation history</small></div>
-                            <div class="arrow" aria-hidden="true">↓</div>
-                            <div class="node accent"><strong>Query interpretation &amp; procedure identification</strong><small>Determine relevant content and procedural context</small></div>
-                            <div class="arrow" aria-hidden="true">↓</div>
-                            <div class="two">
-                                <div class="node"><strong>Semantic retrieval</strong><small>Vector search over paragraph-based chunks</small></div>
-                                <div class="node"><strong>Structured retrieval</strong><small>Procedure outlines, ordered sections and document references</small></div>
-                            </div>
-                            <div class="arrow" aria-hidden="true">↓</div>
-                            <div class="node accent"><strong>Context selection &amp; assembly</strong><small>Relevant information with procedural structure</small></div>
-                            <div class="arrow" aria-hidden="true">↓</div>
-                            <div class="node"><strong>Local language model</strong><small>Grounded response generation</small></div>
-                            <div class="arrow" aria-hidden="true">↓</div>
-                            <div class="node"><strong>Conversational guidance</strong><small>Relevant instructions and document references</small></div>
-                            <figcaption>Conceptual architecture. Paragraph-based chunking is a document preparation technique supporting semantic retrieval, rather than a separate search engine. The diagram is not an exact code execution flow.</figcaption>
-                        </div>
-                        <h3>Context-aware conversational interaction</h3>
-                        <p><strong>Challenge:</strong> Employees may request a complete procedure, ask about a particular step or change topics without explicitly identifying the subject of every question.</p>
-                        <p><strong>Approach:</strong> Introduced conversation history, procedure identification and context-management mechanisms to maintain relevant information, support follow-up questions and handle transitions between procedures.</p>
-                        <h3>Response performance &amp; cost-effective deployment</h3>
-                        <p><strong>Challenge:</strong> Provide responsive, reliable interactions while minimizing computing requirements and deployment costs.</p>
-                        <p><strong>Approach:</strong> Evaluated lightweight local language models, optimized context selection and leveraged model caching to reduce response latency while exploring affordable hardware options.</p>
-                        <p class="muted">These approaches are being refined and tested as part of the proof of concept; retrieval accuracy and end-to-end performance have not yet been validated in customer trials.</p>
-                    </section>
-                    <section id="impact">
-                        <div class="eyebrow">Expected business value</div>
-                        <h2>Measure operational impact, not just AI performance</h2>
-                        <div class="grid">
-                            <div class="panel"><h3>Productive time</h3><p class="muted">Reduce time spent searching for procedures and waiting for guidance.</p></div>
-                            <div class="panel"><h3>Operational independence</h3><p class="muted">Reduce routine dependency on experienced personnel for procedural questions.</p></div>
-                            <div class="panel"><h3>Onboarding</h3><p class="muted">Help new employees reach expected productivity sooner.</p></div>
-                        </div>
-                        <h3 style="margin-top:24px">Proposed validation metrics</h3>
-                        <div style="overflow-x:auto">
-                            <table style="width:100%;border-collapse:collapse;text-align:left;font-size:.9rem">
-                                <thead><tr><th scope="col" style="padding:8px 10px">Metric</th><th scope="col" style="padding:8px 10px">What it validates</th></tr></thead>
-                                <tbody>
-                                    <tr><th scope="row" style="padding:8px 10px;border-top:1px solid var(--line)">Time to find a procedure</th><td style="padding:8px 10px;border-top:1px solid var(--line)">Access to operational knowledge</td></tr>
-                                    <tr><th scope="row" style="padding:8px 10px;border-top:1px solid var(--line)">Task completion time</th><td style="padding:8px 10px;border-top:1px solid var(--line)">Employee productivity</td></tr>
-                                    <tr><th scope="row" style="padding:8px 10px;border-top:1px solid var(--line)">Requests for supervisor assistance</th><td style="padding:8px 10px;border-top:1px solid var(--line)">Operational independence</td></tr>
-                                    <tr><th scope="row" style="padding:8px 10px;border-top:1px solid var(--line)">Procedure execution accuracy</th><td style="padding:8px 10px;border-top:1px solid var(--line)">Quality and consistency</td></tr>
-                                    <tr><th scope="row" style="padding:8px 10px;border-top:1px solid var(--line)">Time to reach expected productivity</th><td style="padding:8px 10px;border-top:1px solid var(--line)">Onboarding effectiveness</td></tr>
-                                    <tr><th scope="row" style="padding:8px 10px;border-top:1px solid var(--line)">Retrieval accuracy and response latency</th><td style="padding:8px 10px;border-top:1px solid var(--line)">Technical feasibility</td></tr>
-                                </tbody>
-                            </table>
-                        </div>
-                        <p class="muted" style="margin-top:18px">These are proposed validation criteria and expected benefits, not measured customer outcomes.</p>
-                    </section>
-                    <section id="ownership">
-                        <h2>Contributions &amp; current status</h2>
-                        <p>I lead the initiative from customer discovery and problem definition through solution design and prototype development, combining product leadership, software engineering and applied AI.</p>
-                        <p>The proof of concept is currently under development, with emphasis on retrieval accuracy, conversational context, response performance and eventual customer value validation. The next step is to evaluate the prototype with potential customers and determine whether the benefits justify further development.</p>
-                    </section>
-                </div>
-            </div>
-        </main>
-        <footer class="footer case-footer">
-            <div class="wrap foot-inner">
-                <span>© Yonattan Louise · Product Leadership &amp; Software Engineering</span>
-                <a href="../index.html#voice-assistant">Portfolio</a>
-            </div>
-        </footer>
-        <script defer="" src="../assets/js/study-sidebar.js"></script>
-    </body>
+<head><script src="../assets/js/theme.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#0b111c" name="theme-color"/>
+<meta content="Independent product discovery initiative exploring AI-assisted industrial knowledge transfer through market research, rapid prototyping and planned field validation." name="description"/>
+<title>Intelligent Voice Assistant — RAG | Yonattan Louise</title>
+
+<link href="../assets/css/theme.css" rel="stylesheet"/><link href="../assets/css/case-study.css" rel="stylesheet"/><style>
+.phase-current { outline: 2px solid #4387dc; outline-offset: -2px; }
+.phase-label { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-bottom: .5rem; }
+.article .hypothesis { border-inline-start: 3px solid #4387dc; padding: .5rem 1rem; margin: 1rem 0; }
+.article .experiment { border-bottom: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 16%, transparent); padding: .8rem 0; }
+.article .experiment:last-child { border-bottom: 0; }
+.article .experiment h3 { margin: 0 0 .4rem; }
+.article .experiment p { margin: 0 0 .5rem; }
+</style></head>
+<body>
+<header>
+<nav aria-label="Main navigation" class="topnav">
+<a class="brand" href="../index.html"><span class="mark">YL</span> YONATTAN LOUISE</a>
+<div class="toplinks">
+<a class="back" href="../index.html#voice-assistant">← Back to portfolio</a>
+<button aria-label="Switch to light theme" aria-pressed="true" class="theme-toggle" hidden="" type="button"><svg aria-hidden="true" class="sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"></path></svg><svg aria-hidden="true" class="moon" viewbox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11A9 9 0 1 0 20 15Z"></path></svg><span class="theme-label">Light mode</span></button></div>
+</nav>
+</header>
+<section class="hero">
+<div class="wrap">
+<div class="hero-inner">
+<div>
+<div class="eyebrow"><span class="dot"></span> APPLIED AI / PRODUCT DISCOVERY / WORK IN PROGRESS</div>
+<p style="font-weight: 700; margin: 16px 0 0;">Intelligent Voice Assistant — RAG</p>
+<h1>Exploring AI-assisted knowledge transfer in <span>industrial environments.</span></h1>
+<p>Following interviews with more than 30 companies, I am developing a proof of concept to explore whether conversational AI can address challenges associated with employee turnover, training and access to operational knowledge.</p>
+<div class="chips">
+<span class="chip">RAG</span>
+<span class="chip">Local LLM</span>
+<span class="chip">Document Retrieval</span>
+<span class="chip">Conversational Context</span>
+</div>
+<div class="actions">
+<a class="btn primary" href="#overview">Explore project ↓</a>
+<a class="btn secondary" href="#validation">Validation strategy ↗</a>
+</div>
+</div>
+<div aria-label="Project summary" class="terminal">
+<div class="term-head"><span class="term-title" style="margin-left: 0;">PROJECT AT A GLANCE</span></div>
+<div class="term-body" style="font-family: inherit; font-size: 14px; line-height: 1.6;">
+<div><strong>Role</strong><br/>Independent Product Discovery &amp; AI Development</div>
+<hr/>
+<div><strong>Current focus</strong><br/>Rapid prototyping and technical feasibility</div>
+<hr/>
+<div><strong>Next milestone</strong><br/>Validate the product hypothesis in an industrial environment</div>
+</div>
+</div>
+</div>
+<div class="stats" aria-label="Project phases">
+<div class="stat"><small>Phase 1 · Completed initial research</small><strong>Market Research</strong><small>30+ companies interviewed</small></div>
+<div class="stat phase-current"><small>Phase 2 · In progress</small><strong>PoC &amp; Prototype</strong><small>Technical feasibility</small></div>
+<div class="stat"><small>Phase 3 · Planned</small><strong>Industrial Validation</strong><small>Business value assessment</small></div>
+</div>
+</div>
+</section>
+<div class="wrap content">
+<aside aria-label="Case study navigation" class="side">
+<div class="side-label">ON THIS PAGE</div>
+<nav class="toc">
+<a href="#overview">Project Overview</a>
+<a href="#research">Market Research</a>
+<a href="#hypothesis">Product Hypothesis</a>
+<a href="#approach">PoC &amp; Prototype Development</a>
+<a href="#challenge">Engineering Challenges</a>
+<a href="#validation">Industrial Validation</a>
+<a href="#next-steps">Current Status &amp; Next Steps</a>
+</nav>
+</aside>
+<main class="article">
+<section id="overview">
+<h2>Project Overview</h2>
+<p>This independent initiative investigates whether AI can help industrial companies improve knowledge transfer and support new employees during onboarding. The project follows a hypothesis-driven approach: identify a relevant customer problem, build a rapid prototype and evaluate its value before committing to product development.</p>
+<figure class="project-figure">
+<img alt="Concept illustration of a potential voice-guided industrial assistant" loading="lazy" src="../assets/images/projects/intelligent-voice-assistant.png"/>
+<figcaption>Concept illustration of the proposed application, not a deployed product.</figcaption>
+</figure>
+</section>
+<section id="research">
+<div class="phase-label">Phase 1 · Initial research completed</div>
+<h2>Market Research &amp; Problem Discovery</h2>
+<p>I conducted interviews with more than 30 companies to identify industrial challenges that could potentially be addressed through AI. Employee turnover emerged as a significant concern, particularly where new employees depend on experienced personnel to learn procedures and perform unfamiliar tasks.</p>
+<p>This finding led me to explore ways to make operational knowledge more accessible at the point of work, rather than starting with a predetermined AI solution.</p>
+</section>
+<section id="hypothesis">
+<h2>Product Hypothesis</h2>
+<div class="hypothesis"><p>Providing new employees with conversational, context-aware access to approved operational procedures could reduce their dependency on experienced personnel and increase their effective productive time during onboarding.</p></div>
+<p>The objective is to determine whether this approach offers sufficient operational and economic value to justify further product development. These benefits remain hypotheses to be tested.</p>
+</section>
+<section id="approach">
+<div class="phase-label">Phase 2 · In progress</div>
+<h2>PoC &amp; Prototype Development</h2>
+<p>I am developing a rapid prototype to evaluate the technical feasibility of the proposed solution. The current proof of concept supports document ingestion, retrieval and local LLM text responses. The intended voice-guided experience will extend these foundational capabilities.</p>
+<div aria-label="Prototype workflow" class="flow">
+<div class="flow-step"><b>Technical manuals &amp; structured ingestion</b></div>
+<div aria-hidden="true" class="flow-arrow">↓</div>
+<div class="flow-step"><b>Hybrid retrieval &amp; conversational context</b></div>
+<div aria-hidden="true" class="flow-arrow">↓</div>
+<div class="flow-step"><b>Local LLM generates grounded text responses</b></div>
+<div aria-hidden="true" class="flow-arrow">↓</div>
+<div class="flow-step"><b>Planned extension: speech input &amp; output</b></div>
+</div>
+</section>
+<section id="challenge">
+<h2>Engineering Challenges &amp; Approaches</h2>
+<p>Three key areas of experimentation are shaping the prototype:</p>
+<div class="experiment"><h3>Reliable procedure retrieval</h3><p>Technical manuals contain hierarchical procedures and related sections. I am exploring hybrid retrieval combining semantic search with structured document information to improve procedure selection and preserve context.</p></div>
+<div class="experiment"><h3>Conversational continuity</h3><p>Follow-up questions may refer to previous steps without explicitly naming the procedure. I am exploring procedure-aware context management to support follow-ups and topic changes.</p></div>
+<div class="experiment"><h3>Response quality, latency &amp; deployment cost</h3><p>I am experimenting with lightweight local language models and efficient context management to evaluate the trade-offs between response quality, inference speed and hardware requirements.</p></div>
+</section>
+<section id="validation">
+<div class="phase-label">Phase 3 · Planned</div>
+<h2>Industrial Validation Strategy</h2>
+<p>Once the prototype is ready, the next phase will be to evaluate it with employees in a real industrial environment. The proposed approach is to compare selected tasks using existing training and information-access methods against tasks supported by the prototype, with appropriate supervision and approved procedures.</p>
+<div class="experiment"><h3>Operational value</h3><p>Measure procedure retrieval time, trainer interventions and effective productive time during onboarding.</p></div>
+<div class="experiment"><h3>Technical reliability &amp; usability</h3><p>Evaluate response accuracy against approved procedures, response latency, speech usability under industrial noise and employee acceptance. Incorrect or uncertain guidance should be escalated to qualified personnel.</p></div>
+<div class="experiment"><h3>Economic viability</h3><p>Assess potential operational savings against deployment, maintenance and knowledge-management costs.</p></div>
+<p>The findings will inform whether to continue, refine or discontinue the proposed solution. Field validation has not yet taken place.</p>
+</section>
+<section id="next-steps">
+<h2>Current Status &amp; Next Steps</h2>
+<p>The initial market research has been conducted and the proof of concept is under active development. Current priorities are improving retrieval quality, integrating speech input and output, and preparing a prototype suitable for industrial evaluation.</p>
+<p>My focus is to reduce uncertainty through incremental experimentation, using technical evidence and customer feedback to guide the next investment decision.</p>
+</section>
+</main>
+</div>
+<footer class="footer">
+<div class="wrap foot-inner">
+<span>© Yonattan Louise · Engineering portfolio</span>
+<a href="../index.html#voice-assistant">Back to selected work</a>
+</div>
+</footer>
+<script>
+            const links = [...document.querySelectorAll('.toc a')];
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver(entries => {
+                    for (const entry of entries) {
+                        if (entry.isIntersecting) {
+                            links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+                        }
+                    }
+                }, { rootMargin: '-16% 0px -69% 0px' });
+                document.querySelectorAll('main section[id]').forEach(section => observer.observe(section));
+            }
+        </script>
+</body>
 </html>
